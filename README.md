@@ -59,7 +59,7 @@ If the player does not load, refresh the page, or open the file itself:
 <details>
 <summary><strong>Watch the code walkthrough: graph, code and design decisions (2:53)</strong></summary>
 
-https://github.com/user-attachments/assets/6f22a8fa-2434-4a3d-a0ec-1dc7cea83fcc
+https://github.com/user-attachments/assets/405c05f2-a0da-4833-91cf-a2edfe1eb4fd
 
 If the player does not load, refresh the page, or open the file itself:
 [`docs/demo/talent-market-scout-walkthrough.mp4`](docs/demo/talent-market-scout-walkthrough.mp4).

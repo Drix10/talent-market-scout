@@ -2,9 +2,9 @@
 
 A narrated tour (2:53) of the graph, the typed state, both routing functions, the split pause, the search tool,
 literal verification, the retry ladder, the number check, the confidence rule and the known limits.
-Every slide shows real lines from this repository.
+The code slides show real lines from this repository.
 
-https://github.com/user-attachments/assets/6f22a8fa-2434-4a3d-a0ec-1dc7cea83fcc
+https://github.com/user-attachments/assets/405c05f2-a0da-4833-91cf-a2edfe1eb4fd
 
 If the player does not load, refresh the page, or download the file:
 [`demo/talent-market-scout-walkthrough.mp4`](demo/talent-market-scout-walkthrough.mp4).
