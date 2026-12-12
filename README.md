@@ -38,13 +38,27 @@ postings behind it.
 
 ## See it first
 
-https://github.com/user-attachments/assets/61f2234c-a6fa-4b92-b7c8-881f903c389b
+<p align="center">
+  <a href="docs/demo/talent-market-scout-demo.mp4"><img src="docs/demo/talent-market-scout-demo.gif" alt="A vague request, Engineer in Texas: the agent pauses with two questions, shows a search plan that is edited, runs the search and extraction, and opens the brief with its evidence, numbers and run log" width="840" /></a>
+</p>
 
 <p align="center"><sub>
-  A vague request ("Engineer, Texas"): two questions, an edited search plan, then the brief with its evidence. 2:47, narrated and captioned.<br />
-  Searches in the recording replay responses cached from the live Adzuna API, and the wait is sped up.
-  The same file is in the repo at <a href="docs/demo/talent-market-scout-demo.mp4">docs/demo</a>.
+  A vague request ("Engineer, Texas"): two questions, an edited search plan, then the brief with its evidence. The preview is silent and sped up.
 </sub></p>
+
+<details>
+<summary><strong>Watch the full demo with narration and captions (2:47)</strong></summary>
+
+https://github.com/user-attachments/assets/61f2234c-a6fa-4b92-b7c8-881f903c389b
+
+If the player does not load, refresh the page, or open the file itself:
+[`docs/demo/talent-market-scout-demo.mp4`](docs/demo/talent-market-scout-demo.mp4).
+
+</details>
+
+Searches in the recording replay responses cached from the live Adzuna API, and the wait for the model is
+sped up. It is a separate run of the same request as the saved sample below, so a few counts differ: which
+titles count as the role is a model judgement, and it can change between runs.
 
 Two runs are saved in [`samples/`](samples). Each folder holds `brief.md`, `brief.json`, `questions.json`
 (what was asked and answered) and `evidence.json` (the postings and extractions behind every number).
@@ -234,7 +248,8 @@ runtime context.
 - **Skills count once per posting**, after spelling variants are merged. The model proposes the merges;
   code accepts one only when the two spellings are nearly the same string, so two different products
   cannot be merged. Shares are of the postings that name any skill, and the brief states how many do.
-  A skill is reported or recommended only when at least three postings name it.
+  A finding or recommendation names a skill only when at least three postings name it; the skills table
+  lists every skill with its count.
 - **The wording is checked.** Every numeral in the model's prose must appear in the computed fact it
   describes, and every number in the fact must survive the rewording. A sentence that fails either way
   is replaced by the fact's own code-written sentence.
