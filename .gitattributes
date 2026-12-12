@@ -1,0 +1,6 @@
+# LF everywhere, so diffs stay clean across Windows, macOS and Linux
+* text=auto eol=lf
+*.mp4 binary
+*.gif binary
+*.png binary
+*.jpg binary
