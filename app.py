@@ -167,7 +167,8 @@ def render_numbers(brief):
         st.caption(f"{brief.stats.skill_postings} of {d.analysed} postings name a skill in the text Adzuna provides; "
                    "counts below are postings.")
         top = brief.stats.skills[:15]
-        st.bar_chart({s.name: s.count for s in top}, horizontal=True)
+        st.bar_chart([{"Skill": s.name, "Postings": s.count} for s in top], x="Skill", y="Postings", horizontal=True,
+                     sort="-Postings")  # most requested first, not alphabetical
         merged = [{"Skill": s.name, "Merged spellings": ", ".join(s.variants)} for s in top if len(s.variants) > 1]
         if merged:
             st.caption("Spelling variants merged into one skill")

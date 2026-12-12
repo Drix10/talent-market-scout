@@ -20,7 +20,7 @@
 <td align="center" width="25%"><h3>Every figure</h3>computed in code<br><sub>and recomputed by <code>scout verify</code></sub></td>
 <td align="center" width="25%"><h3>34 of 34</h3>ask-or-proceed decisions<br><sub><a href="#evals">10 held out</a> from prompt tuning</sub></td>
 <td align="center" width="25%"><h3>44 of 44</h3>title relevance calls<br><sub><a href="#evals">labelled eval</a> on the live model</sub></td>
-<td align="center" width="25%"><h3>286</h3>offline tests<br><sub>no keys, no network, about 10 s</sub></td>
+<td align="center" width="25%"><h3>286</h3>offline tests<br><sub>no keys, no network</sub></td>
 </tr>
 </table>
 
