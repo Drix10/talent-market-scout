@@ -56,6 +56,16 @@ If the player does not load, refresh the page, or open the file itself:
 
 </details>
 
+<details>
+<summary><strong>Watch the code walkthrough: graph, code and design decisions (2:53)</strong></summary>
+
+https://github.com/user-attachments/assets/6f22a8fa-2434-4a3d-a0ec-1dc7cea83fcc
+
+If the player does not load, refresh the page, or open the file itself:
+[`docs/demo/talent-market-scout-walkthrough.mp4`](docs/demo/talent-market-scout-walkthrough.mp4).
+
+</details>
+
 Searches in the recording replay responses cached from the live Adzuna API, and the wait for the model is
 sped up. It is a separate run of the same request as the saved sample below, so a few counts differ: which
 titles count as the role is a model judgement, and it can change between runs.
