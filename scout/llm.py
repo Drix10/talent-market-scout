@@ -43,9 +43,11 @@ def get_model(name: str):
 
 
 def model_names() -> list[str]:
+    """The primary model, then each fallback in the order SCOUT_FALLBACK_MODEL lists them."""
     names = [config.MODEL]
-    if config.FALLBACK_MODEL and config.FALLBACK_MODEL != config.MODEL:
-        names.append(config.FALLBACK_MODEL)
+    for name in config.FALLBACK_MODEL.split(","):
+        if name.strip() and name.strip() not in names:
+            names.append(name.strip())
     return names
 
 
@@ -79,7 +81,7 @@ def structured(schema: type[T], messages: list, *, check: Optional[Callable[[T],
                label: str = "") -> T:
     """Return a validated `schema` instance, or raise LLMError.
 
-    Ladder: primary model -> primary again -> fallback model. A malformed or rejected
+    Ladder: primary model -> primary again -> each fallback model in turn. A malformed or rejected
     answer is fed back to the model as a correction. A provider error (timeout, server
     error) is retried after a short wait without feedback; a model that refuses for
     quota is skipped for the rest of the call, because asking it again cannot help.

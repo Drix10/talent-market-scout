@@ -204,3 +204,20 @@ def test_model_over_quota_is_asked_once_then_the_fallback_answers(monkeypatch):
     monkeypatch.setattr(llm.time, "sleep", lambda s: pytest.fail("no wait is needed before moving to another model"))
     assert llm.structured(Answer, ["hi"]) == Answer(value=7)
     assert primary.asked == 1
+
+
+def test_fallback_setting_may_list_several_models(monkeypatch):
+    monkeypatch.setattr(config, "MODEL", "primary")
+    monkeypatch.setattr(config, "FALLBACK_MODEL", "second, third ,primary,")
+    assert llm.model_names() == ["primary", "second", "third"]
+
+
+def test_second_fallback_answers_when_the_first_is_over_quota_too(monkeypatch):
+    refusing = {"primary": Refuses(), "second": Refuses()}  # e.g. both have used up their daily allowance
+    monkeypatch.setattr(config, "MODEL", "primary")
+    monkeypatch.setattr(config, "FALLBACK_MODEL", "second,third")
+    monkeypatch.setattr(config, "LLM_RPM", 0)
+    monkeypatch.setattr(llm, "get_model", lambda name: refusing.get(name) or Answers())
+    monkeypatch.setattr(llm.time, "sleep", lambda s: pytest.fail("no wait is needed before moving to another model"))
+    assert llm.structured(Answer, ["hi"]) == Answer(value=7)
+    assert (refusing["primary"].asked, refusing["second"].asked) == (1, 1)

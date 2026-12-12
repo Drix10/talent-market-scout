@@ -20,10 +20,11 @@ def _int(name: str, default: int) -> int:
 # Any init_chat_model string. No temperature is passed: current models ignore or
 # reject it, and every number in the brief is computed in code anyway.
 MODEL = os.getenv("SCOUT_MODEL", "google_genai:gemini-3.5-flash-lite")
-# The fallback must draw on a different quota from MODEL, or it cannot rescue a rate-limited call.
-# Measured on a free Gemini key: gemini-2.5-flash is counted against gemini-3.5-flash-lite's quota;
-# gemini-3.8-flash has its own (and is slower, which is acceptable for a fallback).
-FALLBACK_MODEL = os.getenv("SCOUT_FALLBACK_MODEL", "google_genai:gemini-3.8-flash")
+# Fallbacks, tried in order (comma separated). Each must draw on a different quota from MODEL, or it cannot
+# rescue a rate-limited call. Measured on a free Gemini key: gemini-2.5-flash is counted against
+# gemini-3.5-flash-lite's quota; gemini-3.8-flash has its own (and is slower, which is acceptable for a
+# fallback). The free tier also caps requests per model per day, hence a second fallback.
+FALLBACK_MODEL = os.getenv("SCOUT_FALLBACK_MODEL", "google_genai:gemini-3.8-flash,google_genai:gemini-3.5-flash")
 LLM_TIMEOUT_S = _int("SCOUT_LLM_TIMEOUT_S", 90)
 MAX_CONCURRENCY = _int("SCOUT_MAX_CONCURRENCY", 4)  # parallel LLM calls
 # Calls allowed per model in any rolling minute; 0 turns pacing off. Gemini's free tier allows 15,
