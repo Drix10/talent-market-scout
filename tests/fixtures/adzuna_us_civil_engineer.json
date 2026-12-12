@@ -1,0 +1,354 @@
+{
+  "count": 880,
+  "mean": 88000.0,
+  "results": [
+    {
+      "id": "1000",
+      "title": "<strong>Civil</strong> <strong>Engineer</strong> II",
+      "description": "Design drainage and roadway plans using AutoCAD Civil 3D. PE license preferred.",
+      "created": "2026-12-01T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1000",
+      "location": {
+        "display_name": "Austin, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Austin"
+        ]
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref0",
+      "company": {
+        "display_name": "Lone Star Infrastructure"
+      },
+      "salary_min": 78000,
+      "salary_max": 98000,
+      "salary_is_predicted": "0"
+    },
+    {
+      "id": "1001",
+      "title": "Civil Engineer",
+      "description": "Review site plans. EIT or PE.",
+      "created": "2026-12-02T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1001",
+      "location": {
+        "display_name": "Austin, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Austin"
+        ]
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref1",
+      "company": {
+        "display_name": "City of Austin"
+      },
+      "salary_min": 82000.5,
+      "salary_max": 104000,
+      "salary_is_predicted": "1"
+    },
+    {
+      "id": "1002",
+      "title": "Senior Civil Engineer",
+      "description": "Lead land development projects. Civil 3D, HEC-RAS.",
+      "created": "2026-12-03T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1002",
+      "location": {
+        "display_name": "Austin, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Austin"
+        ]
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref2",
+      "company": {
+        "display_name": "Barton Springs Group"
+      },
+      "salary_min": 115000,
+      "salary_max": 140000,
+      "salary_is_predicted": "0"
+    },
+    {
+      "id": "1003",
+      "title": "Civil Engineer (Contract)",
+      "description": "Contract position, $48 - $60 per hour.",
+      "created": "2026-12-04T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1003",
+      "location": {
+        "display_name": "Austin, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Austin"
+        ]
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref3",
+      "company": {
+        "display_name": "Capital Metro Partners"
+      },
+      "salary_min": 48,
+      "salary_max": 60,
+      "salary_is_predicted": "0"
+    },
+    {
+      "id": "1004",
+      "title": "Civil Engineering Technician",
+      "description": "Support field survey crews.",
+      "created": "2026-12-05T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1004",
+      "location": {
+        "display_name": "Austin, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Austin"
+        ]
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref4",
+      "company": {
+        "display_name": "Colorado River Surveys"
+      },
+      "salary_min": 45000,
+      "salary_max": 52000,
+      "salary_is_predicted": "1"
+    },
+    {
+      "id": "1005",
+      "title": "Civil Engineer",
+      "description": "Staffing agency client. Stormwater experience.",
+      "created": "2026-12-06T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1005",
+      "location": {
+        "display_name": "Austin, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Austin"
+        ]
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref5"
+    },
+    {
+      "id": "1006",
+      "title": "Project <strong>Engineer</strong>, Civil",
+      "description": "Construction project engineer, RFIs and submittals.",
+      "created": "2026-12-07T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1006",
+      "location": {
+        "display_name": "Round Rock, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Austin"
+        ]
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref6",
+      "company": {
+        "display_name": "Hill Country Builders"
+      },
+      "salary_min": 70000,
+      "salary_max": 90000,
+      "salary_is_predicted": "0"
+    },
+    {
+      "id": "1007",
+      "title": "Civil Engineer",
+      "description": "Entry level. AutoCAD.",
+      "created": "2026-12-08T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1007",
+      "location": {
+        "display_name": "Austin, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Austin"
+        ]
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref7",
+      "company": {
+        "display_name": "Lone Star Infrastructure"
+      }
+    },
+    {
+      "id": "1008",
+      "title": "Transportation Civil Engineer",
+      "description": "Traffic studies and signal design.",
+      "created": "2026-12-09T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1008",
+      "location": {
+        "display_name": "Austin, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Austin"
+        ]
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref8",
+      "company": {
+        "display_name": "TxDOT"
+      },
+      "salary_min": 90000,
+      "salary_max": 120000,
+      "salary_is_predicted": "1"
+    },
+    {
+      "id": "1009",
+      "title": "Civil Engineer",
+      "description": "Duplicate by title, company and place; different id.",
+      "created": "2026-12-01T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1009",
+      "location": {
+        "display_name": "Austin, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Austin"
+        ]
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref9",
+      "company": {
+        "display_name": "City of Austin"
+      },
+      "salary_min": 82000,
+      "salary_max": 104000,
+      "salary_is_predicted": "1"
+    },
+    {
+      "id": "1010",
+      "title": "Civil Engineer",
+      "description": "Site development. Salary $85,000 - $95,000 a year.",
+      "created": "2026-12-02T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1010",
+      "location": {
+        "display_name": "Austin, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Austin"
+        ]
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref10",
+      "company": {
+        "display_name": "Pecan Street Design"
+      }
+    },
+    {
+      "id": "1011",
+      "title": "Structural Civil Engineer",
+      "description": "Bridge and culvert design, Bentley, <strong>RISA</strong>.",
+      "created": "2026-12-03T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1011",
+      "location": {
+        "display_name": "Austin, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Austin"
+        ]
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref11",
+      "company": {
+        "display_name": "Zilker Consulting"
+      },
+      "salary_min": 95000,
+      "salary_max": 125000,
+      "salary_is_predicted": "0"
+    }
+  ]
+}

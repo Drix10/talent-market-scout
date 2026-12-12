@@ -1,0 +1,351 @@
+{
+  "count": 3412,
+  "mean": 1150000.0,
+  "results": [
+    {
+      "id": "1000",
+      "title": "<strong>Data</strong> <strong>Analyst</strong>",
+      "description": "Use <strong>SQL</strong> and Tableau &amp; Excel to build dashboards. Salary: Rs 9,00,000 per annum.",
+      "created": "2026-12-01T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1000",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref0",
+      "company": {
+        "display_name": "Acme Analytics"
+      }
+    },
+    {
+      "id": "1001",
+      "title": "Senior Data Analyst",
+      "description": "5+ years with Python, SQL and Power BI.",
+      "created": "2026-12-02T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1001",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref1",
+      "company": {
+        "display_name": "Globex Retail"
+      },
+      "salary_min": 1400000,
+      "salary_max": 1800000,
+      "salary_is_predicted": "0"
+    },
+    {
+      "id": "1002",
+      "title": "Data Analyst",
+      "description": "Report on KPIs using SQL.",
+      "created": "2026-12-03T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1002",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref2",
+      "company": {
+        "display_name": "Initech"
+      },
+      "salary_min": 600000,
+      "salary_max": 800000,
+      "salary_is_predicted": 1
+    },
+    {
+      "id": "1003",
+      "title": "Junior Data Analyst",
+      "description": "Entry role. Excel, SQL.",
+      "created": "2026-12-04T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1003",
+      "location": {
+        "display_name": "Bengaluru, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref3",
+      "company": {
+        "display_name": "Umbrella Health"
+      },
+      "salary_min": 45000,
+      "salary_max": 55000,
+      "salary_is_predicted": "0"
+    },
+    {
+      "id": "1004",
+      "title": "Data Analyst",
+      "description": "Python, pandas, Looker.",
+      "created": "2026-12-05T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1004",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref4",
+      "company": {
+        "display_name": "Hooli"
+      },
+      "salary_min": 1000000,
+      "salary_max": 1000000,
+      "salary_is_predicted": "1"
+    },
+    {
+      "id": "1005",
+      "title": "Data Analyst - Remote",
+      "description": "Confidential employer. SQL and Excel.",
+      "created": "2026-12-06T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1005",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref5"
+    },
+    {
+      "id": "1006",
+      "title": "Business Data Analyst",
+      "description": "Stakeholder reporting, SQL, Power BI.",
+      "created": "2026-12-07T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1006",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref6",
+      "company": {
+        "display_name": "Stark Finserv"
+      },
+      "salary_min": 900000,
+      "salary_max": 1300000,
+      "salary_is_predicted": "0"
+    },
+    {
+      "id": "1007",
+      "title": "Data Analyst",
+      "description": "Supply chain analytics with SQL.",
+      "created": "2026-12-08T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1007",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref7",
+      "company": {
+        "display_name": "Wayne Logistics"
+      }
+    },
+    {
+      "id": "1008",
+      "title": "Analytics Associate",
+      "description": "R, SQL, A/B testing.",
+      "created": "2026-12-09T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1008",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref8",
+      "company": {
+        "display_name": "Soylent Foods"
+      },
+      "salary_min": 700000,
+      "salary_max": 900000,
+      "salary_is_predicted": "1"
+    },
+    {
+      "id": "1009",
+      "title": "<strong>Data</strong> <strong>Analyst</strong>",
+      "description": "Duplicate of the first ad, reposted under a new id. SQL, Tableau.",
+      "created": "2026-12-01T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1009",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref9",
+      "company": {
+        "display_name": "Acme Analytics"
+      }
+    },
+    {
+      "id": "1010",
+      "title": "Lead Data Analyst",
+      "description": "Lead a team of four analysts. SQL, Snowflake.",
+      "created": "2026-12-02T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1010",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref10",
+      "company": {
+        "display_name": "Vandelay Industries"
+      },
+      "salary_min": 2200000,
+      "salary_max": 2800000,
+      "salary_is_predicted": "0"
+    },
+    {
+      "id": "1011",
+      "title": "Data Analyst",
+      "description": "Dashboards in Metabase and SQL.",
+      "created": "2026-12-03T09:00:00Z",
+      "redirect_url": "https://www.adzuna.example/land/ad/1011",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "adref": "ref11",
+      "company": {
+        "display_name": "Pied Piper"
+      },
+      "salary_min": 40000,
+      "salary_max": 60000,
+      "salary_is_predicted": "0"
+    }
+  ]
+}
