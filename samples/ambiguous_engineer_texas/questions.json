@@ -1,0 +1,30 @@
+{
+  "request": {
+    "role": "Engineer",
+    "location": "Texas",
+    "details": ""
+  },
+  "resolved": {
+    "role": "Software Engineer",
+    "location": "Austin, TX",
+    "country": "us",
+    "seniority": "unspecified",
+    "work_mode": "unspecified",
+    "currency": null
+  },
+  "clarifications": [
+    {
+      "round": 1,
+      "question_id": "engineering_discipline",
+      "question": "Which kind of engineer are you hiring for?",
+      "answer": "Software Engineer"
+    },
+    {
+      "round": 1,
+      "question_id": "texas_city",
+      "question": "Which city or metro area in Texas?",
+      "answer": "Austin, TX"
+    }
+  ],
+  "error": null
+}

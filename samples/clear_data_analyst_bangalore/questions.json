@@ -1,0 +1,17 @@
+{
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "details": ""
+  },
+  "resolved": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "country": "in",
+    "seniority": "unspecified",
+    "work_mode": "unspecified",
+    "currency": null
+  },
+  "clarifications": [],
+  "error": null
+}

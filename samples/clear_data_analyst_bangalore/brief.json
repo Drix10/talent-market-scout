@@ -1,0 +1,863 @@
+{
+  "schema_version": "1.0",
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "details": ""
+  },
+  "resolved": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "country": "in",
+    "seniority": "unspecified",
+    "work_mode": "unspecified",
+    "currency": null
+  },
+  "summary": "There are 64 live postings for Data Analyst roles in Bangalore over the last 30 days. Across 4 postings that state compensation, the median annual pay is ₹12.8 lakh. The most requested skill in the market is SQL, which is specified in 3 postings.",
+  "insights": [
+    {
+      "fact_id": "demand.volume",
+      "finding": "Adzuna records 64 live postings for Data Analyst in Bangalore over the last 30 days, with 35 of the 63 unique postings sampled being Data Analyst roles.",
+      "confidence": "Medium",
+      "confidence_reason": "Rests on 64 postings: 30 to 99 gives roughly a +/-18 point margin on a share.",
+      "postings_count": 64,
+      "evidence": [],
+      "keys": []
+    },
+    {
+      "fact_id": "demand.freshness",
+      "finding": "A total of 33% of those postings, or 21 of 64, were published in the last 7 days.",
+      "confidence": "Medium",
+      "confidence_reason": "Rests on 64 postings: 30 to 99 gives roughly a +/-18 point margin on a share.",
+      "postings_count": 21,
+      "evidence": [],
+      "keys": []
+    },
+    {
+      "fact_id": "employers.top",
+      "finding": "Hiring is spread across 30 distinct employers in the sample, led by Eurofins GSC IT DC with 3 postings, followed by Euromonitor with 2 postings and HyrHub with 2 postings.",
+      "confidence": "Medium",
+      "confidence_reason": "Rests on 35 postings: 30 to 99 gives roughly a +/-18 point margin on a share.",
+      "postings_count": 7,
+      "evidence": [
+        {
+          "key": "35df1596649cf284",
+          "title": "BI/Data Analyst - Power Platform",
+          "company": "Eurofins GSC IT DC",
+          "url": "https://www.adzuna.in/details/5988869388?utm_medium=api"
+        },
+        {
+          "key": "1f539332b7a395e1",
+          "title": "Senior Data Analyst",
+          "company": "Eurofins GSC IT DC",
+          "url": "https://www.adzuna.in/details/5988869393?utm_medium=api"
+        },
+        {
+          "key": "73d67cc00ca976c4",
+          "title": "Data Analyst",
+          "company": "Eurofins GSC IT DC",
+          "url": "https://www.adzuna.in/details/5969568911?utm_medium=api"
+        },
+        {
+          "key": "570d92fe9524c773",
+          "title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+          "company": "Euromonitor",
+          "url": "https://www.adzuna.in/details/5993356835?utm_medium=api"
+        },
+        {
+          "key": "0a2a5160d7c90912",
+          "title": "(Senior) Data Analyst",
+          "company": "Euromonitor",
+          "url": "https://www.adzuna.in/details/5986177203?utm_medium=api"
+        }
+      ],
+      "keys": [
+        "35df1596649cf284",
+        "1f539332b7a395e1",
+        "73d67cc00ca976c4",
+        "570d92fe9524c773",
+        "0a2a5160d7c90912",
+        "14eb4c73b26428eb",
+        "89f8e6f9469a1f34"
+      ]
+    },
+    {
+      "fact_id": "pay.range",
+      "finding": "Across 4 postings that state pay, the median is ₹12.8 lakh a year, and the middle 50% of postings pay between ₹11 lakh and ₹14.9 lakh.",
+      "confidence": "Low",
+      "confidence_reason": "Rests on 4 postings: fewer than 30 is too few for a dependable share.",
+      "postings_count": 4,
+      "evidence": [
+        {
+          "key": "69a3c66cfc8c25fe",
+          "title": "Senior Data Analyst",
+          "company": "Scripbox",
+          "url": "https://www.adzuna.in/details/5997996462?utm_medium=api"
+        },
+        {
+          "key": "3f27baa0e4ab84b8",
+          "title": "Sr. Data Analyst",
+          "company": "Time Hack Consulting",
+          "url": "https://www.adzuna.in/details/5987233012?utm_medium=api"
+        },
+        {
+          "key": "14eb4c73b26428eb",
+          "title": "Clinical Data Analyst",
+          "company": "HyrHub",
+          "url": "https://www.adzuna.in/details/5964494066?utm_medium=api"
+        },
+        {
+          "key": "89f8e6f9469a1f34",
+          "title": "Senior Clinical Data Analyst",
+          "company": "HyrHub",
+          "url": "https://www.adzuna.in/details/5963084588?utm_medium=api"
+        }
+      ],
+      "keys": [
+        "69a3c66cfc8c25fe",
+        "3f27baa0e4ab84b8",
+        "14eb4c73b26428eb",
+        "89f8e6f9469a1f34"
+      ]
+    },
+    {
+      "fact_id": "pay.transparency",
+      "finding": "Only 11% of the 35 postings state pay, accounting for 4 postings.",
+      "confidence": "Medium",
+      "confidence_reason": "Rests on 35 postings: 30 to 99 gives roughly a +/-18 point margin on a share.",
+      "postings_count": 4,
+      "evidence": [
+        {
+          "key": "69a3c66cfc8c25fe",
+          "title": "Senior Data Analyst",
+          "company": "Scripbox",
+          "url": "https://www.adzuna.in/details/5997996462?utm_medium=api"
+        },
+        {
+          "key": "3f27baa0e4ab84b8",
+          "title": "Sr. Data Analyst",
+          "company": "Time Hack Consulting",
+          "url": "https://www.adzuna.in/details/5987233012?utm_medium=api"
+        },
+        {
+          "key": "14eb4c73b26428eb",
+          "title": "Clinical Data Analyst",
+          "company": "HyrHub",
+          "url": "https://www.adzuna.in/details/5964494066?utm_medium=api"
+        },
+        {
+          "key": "89f8e6f9469a1f34",
+          "title": "Senior Clinical Data Analyst",
+          "company": "HyrHub",
+          "url": "https://www.adzuna.in/details/5963084588?utm_medium=api"
+        }
+      ],
+      "keys": [
+        "69a3c66cfc8c25fe",
+        "3f27baa0e4ab84b8",
+        "14eb4c73b26428eb",
+        "89f8e6f9469a1f34"
+      ]
+    },
+    {
+      "fact_id": "skills.top",
+      "finding": "Only 7 of the 35 postings name a skill in the provided text, with SQL being the most requested skill at 3 postings, or 43%.",
+      "confidence": "Low",
+      "confidence_reason": "Rests on 7 postings: fewer than 30 is too few for a dependable share.",
+      "postings_count": 3,
+      "evidence": [
+        {
+          "key": "fbe1faa07185b40e",
+          "title": "Data Analyst",
+          "company": "Kyndryl",
+          "url": "https://www.adzuna.in/details/6000805227?utm_medium=api"
+        },
+        {
+          "key": "f40313fe51f321b2",
+          "title": "Senior Data Analyst",
+          "company": "Smiths Detection",
+          "url": "https://www.adzuna.in/details/5996767200?utm_medium=api"
+        },
+        {
+          "key": "e8d1f070829d7e9c",
+          "title": "Data Analyst",
+          "company": "Smiths Detection",
+          "url": "https://www.adzuna.in/details/5983734064?utm_medium=api"
+        }
+      ],
+      "keys": [
+        "fbe1faa07185b40e",
+        "f40313fe51f321b2",
+        "e8d1f070829d7e9c"
+      ]
+    },
+    {
+      "fact_id": "titles.common",
+      "finding": "The most common advertised titles are Data Analyst with 13 postings, Senior Data Analyst with 7 postings, (Senior) Data Analyst with 1 posting, AI Data Analyst with 1 posting and BI/Data Analyst - Power Platform with 1 posting.",
+      "confidence": "Medium",
+      "confidence_reason": "Rests on 35 postings: 30 to 99 gives roughly a +/-18 point margin on a share.",
+      "postings_count": 23,
+      "evidence": [
+        {
+          "key": "fbe1faa07185b40e",
+          "title": "Data Analyst",
+          "company": "Kyndryl",
+          "url": "https://www.adzuna.in/details/6000805227?utm_medium=api"
+        },
+        {
+          "key": "cf48abf0e6684164",
+          "title": "Data Analyst",
+          "company": "Insight Global",
+          "url": "https://www.adzuna.in/details/6000804540?utm_medium=api"
+        },
+        {
+          "key": "28418d9ca919936e",
+          "title": "Data Analyst",
+          "company": "Danaher Corporation",
+          "url": "https://www.adzuna.in/details/5995666089?utm_medium=api"
+        },
+        {
+          "key": "7aabf6e8de6d6faa",
+          "title": "Data Analyst",
+          "company": "India’s first online school",
+          "url": "https://www.adzuna.in/details/5989783492?utm_medium=api"
+        },
+        {
+          "key": "1a8c51bf7fdee394",
+          "title": "Data Analyst",
+          "company": "ascendion",
+          "url": "https://www.adzuna.in/details/5987239980?utm_medium=api"
+        }
+      ],
+      "keys": [
+        "fbe1faa07185b40e",
+        "cf48abf0e6684164",
+        "28418d9ca919936e",
+        "7aabf6e8de6d6faa",
+        "1a8c51bf7fdee394",
+        "e8d1f070829d7e9c",
+        "40ee5e638e741e27",
+        "4ac7cdbfdfe31145",
+        "905876b3f02fd1eb",
+        "8901e5985d434e58",
+        "73d67cc00ca976c4",
+        "da2317e4c3657a78",
+        "abb5d64ec104f7c8",
+        "69a3c66cfc8c25fe",
+        "f40313fe51f321b2",
+        "9ff611fa242fa571",
+        "739312be694cc28b",
+        "1f539332b7a395e1",
+        "65a1ab8758d59964",
+        "2a0d1724923cdcb9",
+        "0a2a5160d7c90912",
+        "710f275bd57776fe",
+        "35df1596649cf284"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "title_rationale": "Data Analyst is the most standard job title and represents the largest share of postings at 13 postings.",
+    "salary_band": null,
+    "salary_note": "Too few postings state pay (4); at least 5 are needed for a salary band.",
+    "lead_skills": [
+      "SQL"
+    ],
+    "skills_note": "named in at least 3 of the 7 postings that name any skill"
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "Pressure score 2 of 6. Scoring signals: distinct employers (30 employers, 1 pt), senior share (87%, 1 pt).",
+    "confidence": "Medium",
+    "score": 2,
+    "signals": [
+      {
+        "name": "Market volume",
+        "value": "64 postings",
+        "points": 0,
+        "note": "live postings for the role in the search window"
+      },
+      {
+        "name": "Distinct employers",
+        "value": "30 employers",
+        "points": 1,
+        "note": "employers hiring in the sampled postings"
+      },
+      {
+        "name": "Fresh postings",
+        "value": "33%",
+        "points": 0,
+        "note": "share posted in the last 7 days"
+      },
+      {
+        "name": "Senior share",
+        "value": "87%",
+        "points": 1,
+        "note": "share of senior or lead roles among postings that state a level"
+      }
+    ]
+  },
+  "run_notes": {
+    "questions": [],
+    "queries": [
+      "'Data Analyst' in Bangalore, last 30 days, page 1: 50 postings returned of 64 matching, 50 new (cached)",
+      "'Data Analyst' in Bangalore, last 7 days, page 1: 21 postings returned of 21 matching, 6 new (cached)",
+      "'Data Analyst' in Bangalore, last 30 days, page 2: 14 postings returned of 64 matching, 8 new (cached)",
+      "'Business Data Analyst' in Bangalore, last 30 days, page 1: 2 postings returned of 2 matching, 0 new (cached)"
+    ],
+    "api_calls": 0,
+    "cache_hits": 4,
+    "postings_fetched": 87,
+    "duplicates_removed": 24,
+    "postings_relevant": 35,
+    "postings_analysed": 35,
+    "broadened": [],
+    "assumptions": [
+      "Pay is shown per year in INR.",
+      "For 4 postings Adzuna gives a bare salary number, so its period was inferred from its size.",
+      "Market totals are Adzuna's count of live postings for the primary title, not limited to the analysed sample.",
+      "Adzuna returns only the first 500 characters of each advert, so many postings name no skill there; skill shares are of the postings that do."
+    ],
+    "warnings": [
+      "The model's wording for the brief was rejected, so computed statements were used where it failed the number check.",
+      "Wording was replaced by the computed statement in 1 part(s) that failed the number check."
+    ],
+    "data_source": "Adzuna",
+    "model": "google_genai:gemini-3.5-flash-lite",
+    "generated_at": "2026-12-12T12:48:14+00:00",
+    "thread_id": "97a3cdbd478f"
+  },
+  "stats": {
+    "demand": {
+      "window_days": 30,
+      "market_total": 64,
+      "market_last_7_days": 21,
+      "fresh_share": 0.3281,
+      "fetched": 87,
+      "unique": 63,
+      "relevant": 35,
+      "analysed": 35,
+      "median_age_days": 9.13,
+      "distinct_employers": 30,
+      "top_employers": [
+        {
+          "name": "Eurofins GSC IT DC",
+          "count": 3,
+          "share": 0.0857,
+          "keys": [
+            "35df1596649cf284",
+            "1f539332b7a395e1",
+            "73d67cc00ca976c4"
+          ]
+        },
+        {
+          "name": "Euromonitor",
+          "count": 2,
+          "share": 0.0571,
+          "keys": [
+            "570d92fe9524c773",
+            "0a2a5160d7c90912"
+          ]
+        },
+        {
+          "name": "HyrHub",
+          "count": 2,
+          "share": 0.0571,
+          "keys": [
+            "14eb4c73b26428eb",
+            "89f8e6f9469a1f34"
+          ]
+        },
+        {
+          "name": "Smiths Detection",
+          "count": 2,
+          "share": 0.0571,
+          "keys": [
+            "f40313fe51f321b2",
+            "e8d1f070829d7e9c"
+          ]
+        },
+        {
+          "name": "7-Eleven Global Solution Center – India",
+          "count": 1,
+          "share": 0.0286,
+          "keys": [
+            "9ff611fa242fa571"
+          ]
+        },
+        {
+          "name": "Aditi Tech Consulting",
+          "count": 1,
+          "share": 0.0286,
+          "keys": [
+            "905876b3f02fd1eb"
+          ]
+        },
+        {
+          "name": "CertifyOS",
+          "count": 1,
+          "share": 0.0286,
+          "keys": [
+            "abb5d64ec104f7c8"
+          ]
+        },
+        {
+          "name": "Danaher",
+          "count": 1,
+          "share": 0.0286,
+          "keys": [
+            "28418d9ca919936e"
+          ]
+        },
+        {
+          "name": "Epsilon",
+          "count": 1,
+          "share": 0.0286,
+          "keys": [
+            "739312be694cc28b"
+          ]
+        },
+        {
+          "name": "Fam",
+          "count": 1,
+          "share": 0.0286,
+          "keys": [
+            "da2317e4c3657a78"
+          ]
+        }
+      ]
+    },
+    "pay": {
+      "currency": "INR",
+      "period": "year",
+      "disclosed": 4,
+      "disclosure_share": 0.1143,
+      "median": 1275000.0,
+      "p25": 1100000.0,
+      "p75": 1487500.0,
+      "low": 1100000.0,
+      "high": 1600000.0,
+      "from_api": 4,
+      "from_text": 0,
+      "period_inferred": 4,
+      "excluded_implausible": 0,
+      "excluded_predicted": 0,
+      "seniority_filter": null,
+      "points": [
+        {
+          "key": "69a3c66cfc8c25fe",
+          "low": 1100000.0,
+          "high": 1800000.0,
+          "mid": 1450000.0,
+          "source": "api",
+          "original_low": 1100000.0,
+          "original_high": 1800000.0,
+          "original_currency": "INR",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "3f27baa0e4ab84b8",
+          "low": 1200000.0,
+          "high": 2000000.0,
+          "mid": 1600000.0,
+          "source": "api",
+          "original_low": 1200000.0,
+          "original_high": 2000000.0,
+          "original_currency": "INR",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "14eb4c73b26428eb",
+          "low": 700000.0,
+          "high": 1500000.0,
+          "mid": 1100000.0,
+          "source": "api",
+          "original_low": 700000.0,
+          "original_high": 1500000.0,
+          "original_currency": "INR",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "89f8e6f9469a1f34",
+          "low": 700000.0,
+          "high": 1500000.0,
+          "mid": 1100000.0,
+          "source": "api",
+          "original_low": 700000.0,
+          "original_high": 1500000.0,
+          "original_currency": "INR",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        }
+      ]
+    },
+    "skills": [
+      {
+        "name": "SQL",
+        "count": 3,
+        "share": 0.4286,
+        "keys": [
+          "fbe1faa07185b40e",
+          "f40313fe51f321b2",
+          "e8d1f070829d7e9c"
+        ],
+        "variants": [
+          "SQL"
+        ]
+      },
+      {
+        "name": "Power BI",
+        "count": 2,
+        "share": 0.2857,
+        "keys": [
+          "f40313fe51f321b2",
+          "e8d1f070829d7e9c"
+        ],
+        "variants": [
+          "Power BI"
+        ]
+      },
+      {
+        "name": "API",
+        "count": 1,
+        "share": 0.1429,
+        "keys": [
+          "abb5d64ec104f7c8"
+        ],
+        "variants": [
+          "API"
+        ]
+      },
+      {
+        "name": "DAX",
+        "count": 1,
+        "share": 0.1429,
+        "keys": [
+          "e8d1f070829d7e9c"
+        ],
+        "variants": [
+          "DAX"
+        ]
+      },
+      {
+        "name": "Databricks",
+        "count": 1,
+        "share": 0.1429,
+        "keys": [
+          "905876b3f02fd1eb"
+        ],
+        "variants": [
+          "Databricks"
+        ]
+      },
+      {
+        "name": "ERP",
+        "count": 1,
+        "share": 0.1429,
+        "keys": [
+          "73d67cc00ca976c4"
+        ],
+        "variants": [
+          "ERP"
+        ]
+      },
+      {
+        "name": "LIMS",
+        "count": 1,
+        "share": 0.1429,
+        "keys": [
+          "73d67cc00ca976c4"
+        ],
+        "variants": [
+          "LIMS"
+        ]
+      },
+      {
+        "name": "PL/SQL",
+        "count": 1,
+        "share": 0.1429,
+        "keys": [
+          "fbe1faa07185b40e"
+        ],
+        "variants": [
+          "PL/SQL"
+        ]
+      },
+      {
+        "name": "Power Query",
+        "count": 1,
+        "share": 0.1429,
+        "keys": [
+          "e8d1f070829d7e9c"
+        ],
+        "variants": [
+          "Power Query"
+        ]
+      },
+      {
+        "name": "PySpark",
+        "count": 1,
+        "share": 0.1429,
+        "keys": [
+          "fbe1faa07185b40e"
+        ],
+        "variants": [
+          "PySpark"
+        ]
+      },
+      {
+        "name": "Python",
+        "count": 1,
+        "share": 0.1429,
+        "keys": [
+          "fbe1faa07185b40e"
+        ],
+        "variants": [
+          "Python"
+        ]
+      },
+      {
+        "name": "SAP",
+        "count": 1,
+        "share": 0.1429,
+        "keys": [
+          "905876b3f02fd1eb"
+        ],
+        "variants": [
+          "SAP"
+        ]
+      },
+      {
+        "name": "SAS",
+        "count": 1,
+        "share": 0.1429,
+        "keys": [
+          "fbe1faa07185b40e"
+        ],
+        "variants": [
+          "SAS"
+        ]
+      },
+      {
+        "name": "UPI",
+        "count": 1,
+        "share": 0.1429,
+        "keys": [
+          "da2317e4c3657a78"
+        ],
+        "variants": [
+          "UPI"
+        ]
+      }
+    ],
+    "skill_postings": 7,
+    "titles": [
+      {
+        "name": "Data Analyst",
+        "count": 13,
+        "share": 0.3714,
+        "keys": [
+          "fbe1faa07185b40e",
+          "cf48abf0e6684164",
+          "28418d9ca919936e",
+          "7aabf6e8de6d6faa",
+          "1a8c51bf7fdee394",
+          "e8d1f070829d7e9c",
+          "40ee5e638e741e27",
+          "4ac7cdbfdfe31145",
+          "905876b3f02fd1eb",
+          "8901e5985d434e58",
+          "73d67cc00ca976c4",
+          "da2317e4c3657a78",
+          "abb5d64ec104f7c8"
+        ]
+      },
+      {
+        "name": "Senior Data Analyst",
+        "count": 7,
+        "share": 0.2,
+        "keys": [
+          "69a3c66cfc8c25fe",
+          "f40313fe51f321b2",
+          "9ff611fa242fa571",
+          "739312be694cc28b",
+          "1f539332b7a395e1",
+          "65a1ab8758d59964",
+          "2a0d1724923cdcb9"
+        ]
+      },
+      {
+        "name": "(Senior) Data Analyst",
+        "count": 1,
+        "share": 0.0286,
+        "keys": [
+          "0a2a5160d7c90912"
+        ]
+      },
+      {
+        "name": "AI Data Analyst",
+        "count": 1,
+        "share": 0.0286,
+        "keys": [
+          "710f275bd57776fe"
+        ]
+      },
+      {
+        "name": "BI/Data Analyst - Power Platform",
+        "count": 1,
+        "share": 0.0286,
+        "keys": [
+          "35df1596649cf284"
+        ]
+      },
+      {
+        "name": "Blockchain Reference Data Analyst",
+        "count": 1,
+        "share": 0.0286,
+        "keys": [
+          "fb2d85e6e4aaab41"
+        ]
+      },
+      {
+        "name": "Clinical Data Analyst",
+        "count": 1,
+        "share": 0.0286,
+        "keys": [
+          "14eb4c73b26428eb"
+        ]
+      },
+      {
+        "name": "Clinical Data Analyst II",
+        "count": 1,
+        "share": 0.0286,
+        "keys": [
+          "e275ef02ccbbca88"
+        ]
+      }
+    ],
+    "seniority": [
+      {
+        "name": "unspecified",
+        "count": 20,
+        "share": 0.5714,
+        "keys": [
+          "fbe1faa07185b40e",
+          "cf48abf0e6684164",
+          "28418d9ca919936e",
+          "9ff611fa242fa571",
+          "0c2faf64cafcaf56",
+          "d9d3dcf8194e414e",
+          "7aabf6e8de6d6faa",
+          "1a8c51bf7fdee394",
+          "e8d1f070829d7e9c",
+          "40ee5e638e741e27",
+          "4ac7cdbfdfe31145",
+          "fb2d85e6e4aaab41",
+          "710f275bd57776fe",
+          "905876b3f02fd1eb",
+          "8901e5985d434e58",
+          "73d67cc00ca976c4",
+          "a5bfeb1ca6f9017f",
+          "da2317e4c3657a78",
+          "14eb4c73b26428eb",
+          "abb5d64ec104f7c8"
+        ]
+      },
+      {
+        "name": "senior",
+        "count": 12,
+        "share": 0.3429,
+        "keys": [
+          "69a3c66cfc8c25fe",
+          "f40313fe51f321b2",
+          "570d92fe9524c773",
+          "739312be694cc28b",
+          "35df1596649cf284",
+          "1f539332b7a395e1",
+          "65a1ab8758d59964",
+          "3f27baa0e4ab84b8",
+          "0a2a5160d7c90912",
+          "7683729339d3f40d",
+          "2a0d1724923cdcb9",
+          "89f8e6f9469a1f34"
+        ]
+      },
+      {
+        "name": "mid",
+        "count": 2,
+        "share": 0.0571,
+        "keys": [
+          "e275ef02ccbbca88",
+          "5461d779275e2165"
+        ]
+      },
+      {
+        "name": "lead",
+        "count": 1,
+        "share": 0.0286,
+        "keys": [
+          "ab1a3aaac73463a8"
+        ]
+      }
+    ],
+    "work_mode": [
+      {
+        "name": "unspecified",
+        "count": 34,
+        "share": 0.9714,
+        "keys": [
+          "e275ef02ccbbca88",
+          "fbe1faa07185b40e",
+          "cf48abf0e6684164",
+          "69a3c66cfc8c25fe",
+          "f40313fe51f321b2",
+          "5461d779275e2165",
+          "28418d9ca919936e",
+          "9ff611fa242fa571",
+          "0c2faf64cafcaf56",
+          "570d92fe9524c773",
+          "d9d3dcf8194e414e",
+          "739312be694cc28b",
+          "35df1596649cf284",
+          "1f539332b7a395e1",
+          "65a1ab8758d59964",
+          "1a8c51bf7fdee394",
+          "3f27baa0e4ab84b8",
+          "0a2a5160d7c90912",
+          "e8d1f070829d7e9c",
+          "7683729339d3f40d",
+          "40ee5e638e741e27",
+          "4ac7cdbfdfe31145",
+          "fb2d85e6e4aaab41",
+          "710f275bd57776fe",
+          "905876b3f02fd1eb",
+          "8901e5985d434e58",
+          "2a0d1724923cdcb9",
+          "73d67cc00ca976c4",
+          "a5bfeb1ca6f9017f",
+          "da2317e4c3657a78",
+          "14eb4c73b26428eb",
+          "ab1a3aaac73463a8",
+          "89f8e6f9469a1f34",
+          "abb5d64ec104f7c8"
+        ]
+      },
+      {
+        "name": "onsite",
+        "count": 1,
+        "share": 0.0286,
+        "keys": [
+          "7aabf6e8de6d6faa"
+        ]
+      }
+    ]
+  }
+}

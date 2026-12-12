@@ -1,0 +1,1830 @@
+{
+  "schema_version": "1.0",
+  "request": {
+    "role": "Engineer",
+    "location": "Texas",
+    "details": ""
+  },
+  "resolved": {
+    "role": "Software Engineer",
+    "location": "Austin, TX",
+    "country": "us",
+    "seniority": "unspecified",
+    "work_mode": "unspecified",
+    "currency": null
+  },
+  "summary": "Adzuna counts 445 live postings for Software Engineer in Austin, TX over the last 30 days. Across 23 postings that state pay, the median is $169,000 a year. The most requested skills are Java, Linux, and Python.",
+  "insights": [
+    {
+      "fact_id": "demand.volume",
+      "finding": "Adzuna counts 445 live postings for Software Engineer in Austin, TX over the last 30 days. Of the 140 unique postings sampled, 121 are Software Engineer roles.",
+      "confidence": "High",
+      "confidence_reason": "Rests on 445 postings: 100 or more gives roughly a +/-10 point margin on a share.",
+      "postings_count": 445,
+      "evidence": [],
+      "keys": []
+    },
+    {
+      "fact_id": "demand.freshness",
+      "finding": "39% of those postings (172 of 445) were posted in the last 7 days.",
+      "confidence": "High",
+      "confidence_reason": "Rests on 445 postings: 100 or more gives roughly a +/-10 point margin on a share.",
+      "postings_count": 172,
+      "evidence": [],
+      "keys": []
+    },
+    {
+      "fact_id": "employers.top",
+      "finding": "The employers advertising most are Oracle (15 postings), Elastic (12 postings) and Emerson (6 postings), among 65 distinct employers in the sample.",
+      "confidence": "High",
+      "confidence_reason": "Rests on 121 postings: 100 or more gives roughly a +/-10 point margin on a share.",
+      "postings_count": 33,
+      "evidence": [
+        {
+          "key": "05d046e79a57d255",
+          "title": "Software Developer 3",
+          "company": "Oracle",
+          "url": "https://www.adzuna.com/details/6001012042?utm_medium=api"
+        },
+        {
+          "key": "b0a082c499e85873",
+          "title": "Software Developer 2",
+          "company": "Oracle Corporation",
+          "url": "https://www.adzuna.com/land/ad/6000755865?se=7GY3TiT28RGj6o5JssM-ew&utm_medium=api&v=9D29491748BDC871D76844ABB1CE234CB380871B"
+        },
+        {
+          "key": "f9102a76923114ce",
+          "title": "Senior Software Engineer, Core Infrastructure",
+          "company": "Oracle Corporation",
+          "url": "https://www.adzuna.com/land/ad/6000390924?se=ONWVxiT28RGtX7yeciEipw&utm_medium=api&v=610BFEC149054D3406B2FDDEB7682F532A717059"
+        },
+        {
+          "key": "2856850877d35802",
+          "title": "Software Developer 3",
+          "company": "Oracle Corporation",
+          "url": "https://www.adzuna.com/land/ad/6000390895?se=7GY3TiT28RGj6o5JssM-ew&utm_medium=api&v=E69EB4DE40DF8ABD1C7D8586F97FF66826FB2321"
+        },
+        {
+          "key": "29c0d2d671407e38",
+          "title": "Software Developer 3",
+          "company": "Oracle",
+          "url": "https://www.adzuna.com/details/5999928581?utm_medium=api"
+        }
+      ],
+      "keys": [
+        "05d046e79a57d255",
+        "b0a082c499e85873",
+        "f9102a76923114ce",
+        "2856850877d35802",
+        "29c0d2d671407e38",
+        "e389f9ee402bd135",
+        "55ff9970f1a4130d",
+        "82f63a4d756cb8ee",
+        "f6c7537c0b954154",
+        "1c2166d2df84dc94",
+        "15b6b740126e02c3",
+        "595af1c0c67d9ebf",
+        "633bc04f16bdac72",
+        "11c90736d92423f9",
+        "cb31364f70390810",
+        "ffaef3cea669a1b9",
+        "f64ddce796fd6c7d",
+        "d25c673cae36592f",
+        "9c50802f4f530b4a",
+        "344c8d35e70dbda6",
+        "0795875c90ee898b",
+        "de67dbbd442a7a57",
+        "593e18e66fcbfd9d",
+        "0c4c020562bcb001",
+        "c992419b134d250d",
+        "6902a39de0d04eb8",
+        "fba43d487290de28",
+        "64aeb360d9ecd646",
+        "d663b1d65e3f8cba",
+        "2ea97154fbe2a385",
+        "01df95dfa43c5f85",
+        "e91c865f53348905",
+        "8a07680ea2f282f7"
+      ]
+    },
+    {
+      "fact_id": "pay.range",
+      "finding": "Across 23 postings that state pay, the median is $169,000 a year, and the middle 50% of postings pay between $142,000 and $193,000.",
+      "confidence": "Low",
+      "confidence_reason": "Rests on 23 postings: fewer than 30 is too few for a dependable share.",
+      "postings_count": 23,
+      "evidence": [
+        {
+          "key": "05d046e79a57d255",
+          "title": "Software Developer 3",
+          "company": "Oracle",
+          "url": "https://www.adzuna.com/details/6001012042?utm_medium=api"
+        },
+        {
+          "key": "fd6ae336792e6baf",
+          "title": "Sr. Software Development Engineer, Agentic AI",
+          "company": "Amazon",
+          "url": "https://www.adzuna.com/land/ad/6000935031?se=7GY3TiT28RGj6o5JssM-ew&utm_medium=api&v=432A4DE7B4557429B8EC8B24B85150E1E2F8ADB2"
+        },
+        {
+          "key": "0df4b2dc016c216e",
+          "title": "Remote Software Developer ($200/hr)",
+          "company": "Turing",
+          "url": "https://www.adzuna.com/details/5999028462?utm_medium=api"
+        },
+        {
+          "key": "f6c7537c0b954154",
+          "title": "Senior Software Developer",
+          "company": "Oracle",
+          "url": "https://www.adzuna.com/details/5997432173?utm_medium=api"
+        },
+        {
+          "key": "881151322344c535",
+          "title": "Confluent - Staff Software Engineer - Infrastructure",
+          "company": "IBM",
+          "url": "https://www.adzuna.com/land/ad/5996272974?se=ONWVxiT28RGtX7yeciEipw&utm_medium=api&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3"
+        }
+      ],
+      "keys": [
+        "05d046e79a57d255",
+        "fd6ae336792e6baf",
+        "0df4b2dc016c216e",
+        "f6c7537c0b954154",
+        "881151322344c535",
+        "c7ede0b3f50f85bb",
+        "97011f0b55cc4d6e",
+        "d6f486f15ed6a2ad",
+        "b88fa393a5ebd0a0",
+        "5b7599d1bf19bd33",
+        "e0e95b199af345ad",
+        "55f0388edf059508",
+        "7c569ca1261cbc63",
+        "c05ffc07cde8612e",
+        "825e9fab23fa7b17",
+        "e327b1c0e4169dd9",
+        "50d46c1857395c70",
+        "940782568c2de6af",
+        "6b5d142f0222338b",
+        "eb3c5b61a543e312",
+        "97f241b2c37ee14e",
+        "bcd4fcf6b58dd6f4",
+        "30a49770c9cfa7f4"
+      ]
+    },
+    {
+      "fact_id": "pay.transparency",
+      "finding": "19% of the 121 postings state pay (23 postings).",
+      "confidence": "High",
+      "confidence_reason": "Rests on 121 postings: 100 or more gives roughly a +/-10 point margin on a share.",
+      "postings_count": 23,
+      "evidence": [
+        {
+          "key": "05d046e79a57d255",
+          "title": "Software Developer 3",
+          "company": "Oracle",
+          "url": "https://www.adzuna.com/details/6001012042?utm_medium=api"
+        },
+        {
+          "key": "fd6ae336792e6baf",
+          "title": "Sr. Software Development Engineer, Agentic AI",
+          "company": "Amazon",
+          "url": "https://www.adzuna.com/land/ad/6000935031?se=7GY3TiT28RGj6o5JssM-ew&utm_medium=api&v=432A4DE7B4557429B8EC8B24B85150E1E2F8ADB2"
+        },
+        {
+          "key": "0df4b2dc016c216e",
+          "title": "Remote Software Developer ($200/hr)",
+          "company": "Turing",
+          "url": "https://www.adzuna.com/details/5999028462?utm_medium=api"
+        },
+        {
+          "key": "f6c7537c0b954154",
+          "title": "Senior Software Developer",
+          "company": "Oracle",
+          "url": "https://www.adzuna.com/details/5997432173?utm_medium=api"
+        },
+        {
+          "key": "881151322344c535",
+          "title": "Confluent - Staff Software Engineer - Infrastructure",
+          "company": "IBM",
+          "url": "https://www.adzuna.com/land/ad/5996272974?se=ONWVxiT28RGtX7yeciEipw&utm_medium=api&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3"
+        }
+      ],
+      "keys": [
+        "05d046e79a57d255",
+        "fd6ae336792e6baf",
+        "0df4b2dc016c216e",
+        "f6c7537c0b954154",
+        "881151322344c535",
+        "c7ede0b3f50f85bb",
+        "97011f0b55cc4d6e",
+        "d6f486f15ed6a2ad",
+        "b88fa393a5ebd0a0",
+        "5b7599d1bf19bd33",
+        "e0e95b199af345ad",
+        "55f0388edf059508",
+        "7c569ca1261cbc63",
+        "c05ffc07cde8612e",
+        "825e9fab23fa7b17",
+        "e327b1c0e4169dd9",
+        "50d46c1857395c70",
+        "940782568c2de6af",
+        "6b5d142f0222338b",
+        "eb3c5b61a543e312",
+        "97f241b2c37ee14e",
+        "bcd4fcf6b58dd6f4",
+        "30a49770c9cfa7f4"
+      ]
+    },
+    {
+      "fact_id": "skills.top",
+      "finding": "31 of the 121 postings name a skill in the text Adzuna provides. Among those, the most requested skills are Java (7 postings, 23%), Linux (6 postings, 19%), Python (6 postings, 19%), C/C++ (4 postings, 13%) and React (4 postings, 13%).",
+      "confidence": "Medium",
+      "confidence_reason": "Rests on 31 postings: 30 to 99 gives roughly a +/-18 point margin on a share.",
+      "postings_count": 17,
+      "evidence": [
+        {
+          "key": "15651458d81c0824",
+          "title": "Senior Software Engineer - Java, Google Cloud Platform",
+          "company": "Apex Systems",
+          "url": "https://www.adzuna.com/land/ad/5998545109?se=ONWVxiT28RGtX7yeciEipw&utm_medium=api&v=9F93169D2C364D520E2ED1E51BEB7B9E462D46C0"
+        },
+        {
+          "key": "609bd15508bedc1e",
+          "title": "Java Software Engineer",
+          "company": "Charles Schwab",
+          "url": "https://www.adzuna.com/land/ad/5996234281?se=ONWVxiT28RGtX7yeciEipw&utm_medium=api&v=6B23EBF7B3E6CA10ED4D4CC0117ACDF812452A3F"
+        },
+        {
+          "key": "93c6c623b9bc367c",
+          "title": "Java Software Engineer",
+          "company": "Charles Schwab",
+          "url": "https://www.adzuna.com/details/5991317895?utm_medium=api"
+        },
+        {
+          "key": "3d20b0d2a730b8dc",
+          "title": "Senior Software Engineer – Java & API Security",
+          "company": "Charles Schwab",
+          "url": "https://www.adzuna.com/land/ad/5991300544?se=ONWVxiT28RGtX7yeciEipw&utm_medium=api&v=01EA821FD4F5CDBABC425E8D96E3AE8419576541"
+        },
+        {
+          "key": "31df7e088ea15a51",
+          "title": "Senior Lead Software Engineer – Java/Backend",
+          "company": "Charles Schwab",
+          "url": "https://www.adzuna.com/land/ad/5991299887?se=ONWVxiT28RGtX7yeciEipw&utm_medium=api&v=99B7704A9EDC575E3E070025EE5F6BB236B24D54"
+        }
+      ],
+      "keys": [
+        "15651458d81c0824",
+        "609bd15508bedc1e",
+        "93c6c623b9bc367c",
+        "3d20b0d2a730b8dc",
+        "31df7e088ea15a51",
+        "c3253026ce2380d5",
+        "cc93a0b4398516ff",
+        "97011f0b55cc4d6e",
+        "7354d5cb1d608e1c",
+        "e3cc1bb0453624c5",
+        "a86e0eb24bb166cb",
+        "d5ac6eb7cb29b6da",
+        "e3b561e0089fc2f1",
+        "e14f362db549ccb9",
+        "4eeeaae7b11619f8",
+        "5b7599d1bf19bd33",
+        "825e9fab23fa7b17"
+      ]
+    },
+    {
+      "fact_id": "titles.common",
+      "finding": "The most common advertised titles are Software Engineer (15 postings), Senior Software Engineer (8 postings), Software Developer 2 (4 postings), Staff Software Engineer (4 postings) and Principal Software Engineer (3 postings).",
+      "confidence": "High",
+      "confidence_reason": "Rests on 121 postings: 100 or more gives roughly a +/-10 point margin on a share.",
+      "postings_count": 34,
+      "evidence": [
+        {
+          "key": "64aeb360d9ecd646",
+          "title": "Software Engineer",
+          "company": "Emerson",
+          "url": "https://www.adzuna.com/details/5999307225?utm_medium=api"
+        },
+        {
+          "key": "d663b1d65e3f8cba",
+          "title": "Software Engineer",
+          "company": "Emerson",
+          "url": "https://www.adzuna.com/details/5998097841?utm_medium=api"
+        },
+        {
+          "key": "8348cdcc17b3c775",
+          "title": "Software Engineer",
+          "company": "Coinbase",
+          "url": "https://www.adzuna.com/details/5992551053?utm_medium=api"
+        },
+        {
+          "key": "e14f362db549ccb9",
+          "title": "Software Engineer",
+          "company": "Wert Group",
+          "url": "https://www.adzuna.com/details/5992379691?utm_medium=api"
+        },
+        {
+          "key": "65b09aad95836710",
+          "title": "Software Engineer",
+          "company": "Craftbridge Digital",
+          "url": "https://www.adzuna.com/details/5992379177?utm_medium=api"
+        }
+      ],
+      "keys": [
+        "64aeb360d9ecd646",
+        "d663b1d65e3f8cba",
+        "8348cdcc17b3c775",
+        "e14f362db549ccb9",
+        "65b09aad95836710",
+        "342759f0d5d67dfd",
+        "5b7599d1bf19bd33",
+        "1c24faab9e08f8cd",
+        "c05ffc07cde8612e",
+        "97f241b2c37ee14e",
+        "5272159c6b16c41a",
+        "88b91f8e0bd59a23",
+        "9768664ad3125718",
+        "4ac02bf52e7fe0fb",
+        "abae46076c7aeb13",
+        "89e0ad67d23f3a45",
+        "3fcf7e4c9b44ed30",
+        "314708617a95cc63",
+        "2ea97154fbe2a385",
+        "01df95dfa43c5f85",
+        "8b3c3df4289e6583",
+        "91d66c9c41e1a0cb",
+        "eb3c5b61a543e312",
+        "b0a082c499e85873",
+        "e389f9ee402bd135",
+        "1c2166d2df84dc94",
+        "8aad9dae3894e7a5",
+        "61e69b903cd0b713",
+        "be9872f4c053f1a4",
+        "7e9947ab59466516",
+        "b4f41f066855bf71",
+        "4cf3bf0072152cf1",
+        "a6438aeb29e27b37",
+        "97011f0b55cc4d6e"
+      ]
+    },
+    {
+      "fact_id": "seniority.mix",
+      "finding": "Among the 83 postings that state a level, the split is 57 senior (69%), 14 lead (17%), 7 mid (8%) and 5 junior (6%).",
+      "confidence": "High",
+      "confidence_reason": "Rests on 121 postings: 100 or more gives roughly a +/-10 point margin on a share.",
+      "postings_count": 83,
+      "evidence": [
+        {
+          "key": "05d046e79a57d255",
+          "title": "Software Developer 3",
+          "company": "Oracle",
+          "url": "https://www.adzuna.com/details/6001012042?utm_medium=api"
+        },
+        {
+          "key": "fd6ae336792e6baf",
+          "title": "Sr. Software Development Engineer, Agentic AI",
+          "company": "Amazon",
+          "url": "https://www.adzuna.com/land/ad/6000935031?se=7GY3TiT28RGj6o5JssM-ew&utm_medium=api&v=432A4DE7B4557429B8EC8B24B85150E1E2F8ADB2"
+        },
+        {
+          "key": "f9102a76923114ce",
+          "title": "Senior Software Engineer, Core Infrastructure",
+          "company": "Oracle Corporation",
+          "url": "https://www.adzuna.com/land/ad/6000390924?se=ONWVxiT28RGtX7yeciEipw&utm_medium=api&v=610BFEC149054D3406B2FDDEB7682F532A717059"
+        },
+        {
+          "key": "2856850877d35802",
+          "title": "Software Developer 3",
+          "company": "Oracle Corporation",
+          "url": "https://www.adzuna.com/land/ad/6000390895?se=7GY3TiT28RGj6o5JssM-ew&utm_medium=api&v=E69EB4DE40DF8ABD1C7D8586F97FF66826FB2321"
+        },
+        {
+          "key": "29c0d2d671407e38",
+          "title": "Software Developer 3",
+          "company": "Oracle",
+          "url": "https://www.adzuna.com/details/5999928581?utm_medium=api"
+        }
+      ],
+      "keys": [
+        "05d046e79a57d255",
+        "fd6ae336792e6baf",
+        "f9102a76923114ce",
+        "2856850877d35802",
+        "29c0d2d671407e38",
+        "89e0ad67d23f3a45",
+        "55ff9970f1a4130d",
+        "951db4289e6cac53",
+        "15651458d81c0824",
+        "82f63a4d756cb8ee",
+        "f6c7537c0b954154",
+        "66e7f86fe80863df",
+        "c7ede0b3f50f85bb",
+        "534f17952923810e",
+        "15b6b740126e02c3",
+        "3fcf7e4c9b44ed30",
+        "d4e044aff7c57b1d",
+        "d60d0bf3f7510ffe",
+        "7354d5cb1d608e1c",
+        "ffaef3cea669a1b9",
+        "9c50802f4f530b4a",
+        "344c8d35e70dbda6",
+        "0795875c90ee898b",
+        "de67dbbd442a7a57",
+        "593e18e66fcbfd9d",
+        "0c4c020562bcb001",
+        "c992419b134d250d",
+        "a65c5d335e4b6b99",
+        "6902a39de0d04eb8",
+        "fba43d487290de28",
+        "314708617a95cc63",
+        "3d20b0d2a730b8dc",
+        "2ea97154fbe2a385",
+        "595af1c0c67d9ebf",
+        "633bc04f16bdac72",
+        "01df95dfa43c5f85",
+        "11886eae0aafa6f2",
+        "e051ad2ab53c6e1c",
+        "61f663653f9cc36e",
+        "9a854d0a9ab461f8",
+        "351371c015b25cc4",
+        "7e9947ab59466516",
+        "11c90736d92423f9",
+        "b4f41f066855bf71",
+        "8b3c3df4289e6583",
+        "4718289c00ac0f63",
+        "cb31364f70390810",
+        "50d46c1857395c70",
+        "91d66c9c41e1a0cb",
+        "d3cbd96f6efd04b7",
+        "75e228a44d16432b",
+        "eb3c5b61a543e312",
+        "e91c865f53348905",
+        "8a07680ea2f282f7",
+        "4ac02bf52e7fe0fb",
+        "e3b561e0089fc2f1",
+        "c749ef1da61dd024",
+        "4cf3bf0072152cf1",
+        "de5cd8cb5ffcfe23",
+        "881151322344c535",
+        "a6438aeb29e27b37",
+        "61e69b903cd0b713",
+        "be9872f4c053f1a4",
+        "d0e1663ad0095cd4",
+        "ea6794c6d4a88f2c",
+        "97011f0b55cc4d6e",
+        "f64ddce796fd6c7d",
+        "d25c673cae36592f",
+        "31df7e088ea15a51",
+        "2ffed68aef71cbb4",
+        "30a49770c9cfa7f4",
+        "b0a082c499e85873",
+        "e389f9ee402bd135",
+        "1c2166d2df84dc94",
+        "8aad9dae3894e7a5",
+        "c77cc5aea149672f",
+        "d6f486f15ed6a2ad",
+        "3592141ff280524e",
+        "64aeb360d9ecd646",
+        "d663b1d65e3f8cba",
+        "55f0388edf059508",
+        "69c2796e1c852a4d",
+        "bcd4fcf6b58dd6f4"
+      ]
+    },
+    {
+      "fact_id": "work_mode.mix",
+      "finding": "Of 121 postings analysed, 18 state a work mode: 9 onsite (7%), 5 remote (4%) and 4 hybrid (3%).",
+      "confidence": "High",
+      "confidence_reason": "Rests on 121 postings: 100 or more gives roughly a +/-10 point margin on a share.",
+      "postings_count": 18,
+      "evidence": [
+        {
+          "key": "66e7f86fe80863df",
+          "title": "Full-Stack Software Engineer",
+          "company": "Shree Narayani Networking Solutions Pvt Ltd",
+          "url": "https://www.adzuna.com/details/5996890207?utm_medium=api"
+        },
+        {
+          "key": "8aad9dae3894e7a5",
+          "title": "Software Developer 2",
+          "company": "My3Tech",
+          "url": "https://www.adzuna.com/details/5996877486?utm_medium=api"
+        },
+        {
+          "key": "609bd15508bedc1e",
+          "title": "Java Software Engineer",
+          "company": "Charles Schwab",
+          "url": "https://www.adzuna.com/land/ad/5996234281?se=ONWVxiT28RGtX7yeciEipw&utm_medium=api&v=6B23EBF7B3E6CA10ED4D4CC0117ACDF812452A3F"
+        },
+        {
+          "key": "93c6c623b9bc367c",
+          "title": "Java Software Engineer",
+          "company": "Charles Schwab",
+          "url": "https://www.adzuna.com/details/5991317895?utm_medium=api"
+        },
+        {
+          "key": "3d20b0d2a730b8dc",
+          "title": "Senior Software Engineer – Java & API Security",
+          "company": "Charles Schwab",
+          "url": "https://www.adzuna.com/land/ad/5991300544?se=ONWVxiT28RGtX7yeciEipw&utm_medium=api&v=01EA821FD4F5CDBABC425E8D96E3AE8419576541"
+        }
+      ],
+      "keys": [
+        "66e7f86fe80863df",
+        "8aad9dae3894e7a5",
+        "609bd15508bedc1e",
+        "93c6c623b9bc367c",
+        "3d20b0d2a730b8dc",
+        "31df7e088ea15a51",
+        "c3253026ce2380d5",
+        "5b7599d1bf19bd33",
+        "6b5d142f0222338b",
+        "0df4b2dc016c216e",
+        "d4e044aff7c57b1d",
+        "e14f362db549ccb9",
+        "65b09aad95836710",
+        "c212d1bb63433aaf",
+        "951db4289e6cac53",
+        "15651458d81c0824",
+        "97f241b2c37ee14e",
+        "4ac02bf52e7fe0fb"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "title_rationale": "Software Engineer is the most common advertised title with 15 postings.",
+    "salary_band": {
+      "low": 142500.0,
+      "high": 192875.0,
+      "currency": "USD",
+      "period": "year",
+      "basis": "middle 50% of 23 postings that state pay"
+    },
+    "salary_note": "",
+    "lead_skills": [
+      "Java",
+      "Linux",
+      "Python",
+      "C/C++",
+      "React",
+      "TypeScript"
+    ],
+    "skills_note": "named in at least 3 of the 31 postings that name any skill"
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "Pressure score 4 of 6 based on market volume 445 postings scoring 1 point, distinct employers 65 employers scoring 2 points, and senior share 86% scoring 1 point.",
+    "confidence": "Medium",
+    "score": 4,
+    "signals": [
+      {
+        "name": "Market volume",
+        "value": "445 postings",
+        "points": 1,
+        "note": "live postings for the role in the search window"
+      },
+      {
+        "name": "Distinct employers",
+        "value": "65 employers",
+        "points": 2,
+        "note": "employers hiring in the sampled postings"
+      },
+      {
+        "name": "Fresh postings",
+        "value": "39%",
+        "points": 0,
+        "note": "share posted in the last 7 days"
+      },
+      {
+        "name": "Senior share",
+        "value": "86%",
+        "points": 1,
+        "note": "share of senior or lead roles among postings that state a level"
+      }
+    ]
+  },
+  "run_notes": {
+    "questions": [
+      {
+        "round": 1,
+        "question_id": "engineering_discipline",
+        "question": "Which kind of engineer are you hiring for?",
+        "answer": "Software Engineer"
+      },
+      {
+        "round": 1,
+        "question_id": "texas_city",
+        "question": "Which city or metro area in Texas?",
+        "answer": "Austin, TX"
+      }
+    ],
+    "queries": [
+      "'Software Engineer' in Austin, TX, last 30 days, page 1: 50 postings returned of 445 matching, 50 new (cached)",
+      "'Software Engineer' in Austin, TX, last 7 days, page 1: 50 postings returned of 172 matching, 21 new (cached)",
+      "'Software Engineer' in Austin, TX, last 30 days, page 2: 50 postings returned of 445 matching, 28 new (cached)",
+      "'Software Developer' in Austin, TX, last 30 days, page 1: 50 postings returned of 73 matching, 50 new (cached)",
+      "'SWE' in Austin, TX, last 30 days, page 1: 0 postings returned of 0 matching, 0 new (cached)"
+    ],
+    "api_calls": 0,
+    "cache_hits": 5,
+    "postings_fetched": 200,
+    "duplicates_removed": 60,
+    "postings_relevant": 121,
+    "postings_analysed": 121,
+    "broadened": [],
+    "assumptions": [
+      "Selected Software Engineer as the role based on the user's previous clarification.",
+      "Pay is shown per year in USD.",
+      "For 22 postings Adzuna gives a bare salary number, so its period was inferred from its size.",
+      "98 Adzuna salary estimates were excluded: they are predictions, not pay the employer stated.",
+      "Market totals are Adzuna's count of live postings for the primary title, not limited to the analysed sample.",
+      "Adzuna returns only the first 500 characters of each advert, so many postings name no skill there; skill shares are of the postings that do."
+    ],
+    "warnings": [],
+    "data_source": "Adzuna",
+    "model": "google_genai:gemini-3.5-flash-lite",
+    "generated_at": "2026-12-12T12:48:35+00:00",
+    "thread_id": "46e01a64c5ac"
+  },
+  "stats": {
+    "demand": {
+      "window_days": 30,
+      "market_total": 445,
+      "market_last_7_days": 172,
+      "fresh_share": 0.3865,
+      "fetched": 200,
+      "unique": 140,
+      "relevant": 121,
+      "analysed": 121,
+      "median_age_days": 7.49,
+      "distinct_employers": 65,
+      "top_employers": [
+        {
+          "name": "Oracle",
+          "count": 15,
+          "share": 0.124,
+          "keys": [
+            "05d046e79a57d255",
+            "b0a082c499e85873",
+            "f9102a76923114ce",
+            "2856850877d35802",
+            "29c0d2d671407e38",
+            "e389f9ee402bd135",
+            "55ff9970f1a4130d",
+            "82f63a4d756cb8ee",
+            "f6c7537c0b954154",
+            "1c2166d2df84dc94",
+            "15b6b740126e02c3",
+            "595af1c0c67d9ebf",
+            "633bc04f16bdac72",
+            "11c90736d92423f9",
+            "cb31364f70390810"
+          ]
+        },
+        {
+          "name": "Elastic",
+          "count": 12,
+          "share": 0.0992,
+          "keys": [
+            "ffaef3cea669a1b9",
+            "f64ddce796fd6c7d",
+            "d25c673cae36592f",
+            "9c50802f4f530b4a",
+            "344c8d35e70dbda6",
+            "0795875c90ee898b",
+            "de67dbbd442a7a57",
+            "593e18e66fcbfd9d",
+            "0c4c020562bcb001",
+            "c992419b134d250d",
+            "6902a39de0d04eb8",
+            "fba43d487290de28"
+          ]
+        },
+        {
+          "name": "Emerson",
+          "count": 6,
+          "share": 0.0496,
+          "keys": [
+            "64aeb360d9ecd646",
+            "d663b1d65e3f8cba",
+            "2ea97154fbe2a385",
+            "01df95dfa43c5f85",
+            "e91c865f53348905",
+            "8a07680ea2f282f7"
+          ]
+        },
+        {
+          "name": "Amazon",
+          "count": 4,
+          "share": 0.0331,
+          "keys": [
+            "fd6ae336792e6baf",
+            "d6f486f15ed6a2ad",
+            "e327b1c0e4169dd9",
+            "940782568c2de6af"
+          ]
+        },
+        {
+          "name": "Charles Schwab",
+          "count": 4,
+          "share": 0.0331,
+          "keys": [
+            "609bd15508bedc1e",
+            "93c6c623b9bc367c",
+            "3d20b0d2a730b8dc",
+            "31df7e088ea15a51"
+          ]
+        },
+        {
+          "name": "IBM",
+          "count": 4,
+          "share": 0.0331,
+          "keys": [
+            "881151322344c535",
+            "c7ede0b3f50f85bb",
+            "3c4ef17670e03808",
+            "69c2796e1c852a4d"
+          ]
+        },
+        {
+          "name": "Lumen",
+          "count": 4,
+          "share": 0.0331,
+          "keys": [
+            "a6438aeb29e27b37",
+            "3fcf7e4c9b44ed30",
+            "2ffed68aef71cbb4",
+            "4718289c00ac0f63"
+          ]
+        },
+        {
+          "name": "Procore",
+          "count": 3,
+          "share": 0.0248,
+          "keys": [
+            "61f663653f9cc36e",
+            "9a854d0a9ab461f8",
+            "351371c015b25cc4"
+          ]
+        },
+        {
+          "name": "Apex Systems",
+          "count": 2,
+          "share": 0.0165,
+          "keys": [
+            "951db4289e6cac53",
+            "15651458d81c0824"
+          ]
+        },
+        {
+          "name": "Apple",
+          "count": 2,
+          "share": 0.0165,
+          "keys": [
+            "b4f327e4e577c79f",
+            "91d66c9c41e1a0cb"
+          ]
+        }
+      ]
+    },
+    "pay": {
+      "currency": "USD",
+      "period": "year",
+      "disclosed": 23,
+      "disclosure_share": 0.1901,
+      "median": 169050.0,
+      "p25": 142500.0,
+      "p75": 192875.0,
+      "low": 110000.0,
+      "high": 520000.0,
+      "from_api": 22,
+      "from_text": 1,
+      "period_inferred": 22,
+      "excluded_implausible": 0,
+      "excluded_predicted": 98,
+      "seniority_filter": null,
+      "points": [
+        {
+          "key": "05d046e79a57d255",
+          "low": 96500.0,
+          "high": 209500.0,
+          "mid": 153000.0,
+          "source": "api",
+          "original_low": 96500.0,
+          "original_high": 209500.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "fd6ae336792e6baf",
+          "low": 168100.0,
+          "high": 227400.0,
+          "mid": 197750.0,
+          "source": "api",
+          "original_low": 168100.0,
+          "original_high": 227400.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "0df4b2dc016c216e",
+          "low": 416000.0,
+          "high": 624000.0,
+          "mid": 520000.0,
+          "source": "api",
+          "original_low": 416000.0,
+          "original_high": 624000.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "f6c7537c0b954154",
+          "low": 79800.0,
+          "high": 178100.0,
+          "mid": 128950.0,
+          "source": "api",
+          "original_low": 79800.0,
+          "original_high": 178100.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "881151322344c535",
+          "low": 161000.0,
+          "high": 299000.0,
+          "mid": 230000.0,
+          "source": "api",
+          "original_low": 161000.0,
+          "original_high": 299000.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "c7ede0b3f50f85bb",
+          "low": 131000.0,
+          "high": 245000.0,
+          "mid": 188000.0,
+          "source": "api",
+          "original_low": 131000.0,
+          "original_high": 245000.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "97011f0b55cc4d6e",
+          "low": 175000.0,
+          "high": 225000.0,
+          "mid": 200000.0,
+          "source": "api",
+          "original_low": 175000.0,
+          "original_high": 225000.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "d6f486f15ed6a2ad",
+          "low": 143700.0,
+          "high": 194400.0,
+          "mid": 169050.0,
+          "source": "api",
+          "original_low": 143700.0,
+          "original_high": 194400.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "b88fa393a5ebd0a0",
+          "low": 143700.0,
+          "high": 194400.0,
+          "mid": 169050.0,
+          "source": "api",
+          "original_low": 143700.0,
+          "original_high": 194400.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "5b7599d1bf19bd33",
+          "low": 109428.0,
+          "high": 116209.0,
+          "mid": 112818.5,
+          "source": "api",
+          "original_low": 109428.0,
+          "original_high": 116209.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "e0e95b199af345ad",
+          "low": 200000.0,
+          "high": 200000.0,
+          "mid": 200000.0,
+          "source": "text",
+          "original_low": 200000.0,
+          "original_high": 200000.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": false,
+          "quote": "Up to $200k base"
+        },
+        {
+          "key": "55f0388edf059508",
+          "low": 100000.0,
+          "high": 120000.0,
+          "mid": 110000.0,
+          "source": "api",
+          "original_low": 100000.0,
+          "original_high": 120000.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "7c569ca1261cbc63",
+          "low": 217500.0,
+          "high": 217500.0,
+          "mid": 217500.0,
+          "source": "api",
+          "original_low": 217500.0,
+          "original_high": 217500.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "c05ffc07cde8612e",
+          "low": 120000.0,
+          "high": 150000.0,
+          "mid": 135000.0,
+          "source": "api",
+          "original_low": 120000.0,
+          "original_high": 150000.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "825e9fab23fa7b17",
+          "low": 106000.0,
+          "high": 141000.0,
+          "mid": 123500.0,
+          "source": "api",
+          "original_low": 106000.0,
+          "original_high": 141000.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "e327b1c0e4169dd9",
+          "low": 143700.0,
+          "high": 194400.0,
+          "mid": 169050.0,
+          "source": "api",
+          "original_low": 143700.0,
+          "original_high": 194400.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "50d46c1857395c70",
+          "low": 118800.0,
+          "high": 205600.0,
+          "mid": 162200.0,
+          "source": "api",
+          "original_low": 118800.0,
+          "original_high": 205600.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "940782568c2de6af",
+          "low": 143700.0,
+          "high": 194400.0,
+          "mid": 169050.0,
+          "source": "api",
+          "original_low": 143700.0,
+          "original_high": 194400.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "6b5d142f0222338b",
+          "low": 150000.0,
+          "high": 200000.0,
+          "mid": 175000.0,
+          "source": "api",
+          "original_low": 150000.0,
+          "original_high": 200000.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "eb3c5b61a543e312",
+          "low": 140960.0,
+          "high": 193820.0,
+          "mid": 167390.0,
+          "source": "api",
+          "original_low": 140960.0,
+          "original_high": 193820.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "97f241b2c37ee14e",
+          "low": 125000.0,
+          "high": 175000.0,
+          "mid": 150000.0,
+          "source": "api",
+          "original_low": 125000.0,
+          "original_high": 175000.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "bcd4fcf6b58dd6f4",
+          "low": 105000.0,
+          "high": 130000.0,
+          "mid": 117500.0,
+          "source": "api",
+          "original_low": 105000.0,
+          "original_high": 130000.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        },
+        {
+          "key": "30a49770c9cfa7f4",
+          "low": 150000.0,
+          "high": 220000.0,
+          "mid": 185000.0,
+          "source": "api",
+          "original_low": 150000.0,
+          "original_high": 220000.0,
+          "original_currency": "USD",
+          "original_period": "year",
+          "period_inferred": true,
+          "quote": null
+        }
+      ]
+    },
+    "skills": [
+      {
+        "name": "Java",
+        "count": 7,
+        "share": 0.2258,
+        "keys": [
+          "15651458d81c0824",
+          "609bd15508bedc1e",
+          "93c6c623b9bc367c",
+          "3d20b0d2a730b8dc",
+          "31df7e088ea15a51",
+          "c3253026ce2380d5",
+          "cc93a0b4398516ff"
+        ],
+        "variants": [
+          "Java"
+        ]
+      },
+      {
+        "name": "Linux",
+        "count": 6,
+        "share": 0.1935,
+        "keys": [
+          "97011f0b55cc4d6e",
+          "7354d5cb1d608e1c",
+          "e3cc1bb0453624c5",
+          "a86e0eb24bb166cb",
+          "d5ac6eb7cb29b6da",
+          "e3b561e0089fc2f1"
+        ],
+        "variants": [
+          "Linux"
+        ]
+      },
+      {
+        "name": "Python",
+        "count": 6,
+        "share": 0.1935,
+        "keys": [
+          "7354d5cb1d608e1c",
+          "e14f362db549ccb9",
+          "e3cc1bb0453624c5",
+          "4eeeaae7b11619f8",
+          "a86e0eb24bb166cb",
+          "e3b561e0089fc2f1"
+        ],
+        "variants": [
+          "Python"
+        ]
+      },
+      {
+        "name": "C/C++",
+        "count": 4,
+        "share": 0.129,
+        "keys": [
+          "7354d5cb1d608e1c",
+          "e3cc1bb0453624c5",
+          "4eeeaae7b11619f8",
+          "a86e0eb24bb166cb"
+        ],
+        "variants": [
+          "C/C++"
+        ]
+      },
+      {
+        "name": "React",
+        "count": 4,
+        "share": 0.129,
+        "keys": [
+          "c3253026ce2380d5",
+          "5b7599d1bf19bd33",
+          "cc93a0b4398516ff",
+          "825e9fab23fa7b17"
+        ],
+        "variants": [
+          "React",
+          "React JS"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "count": 4,
+        "share": 0.129,
+        "keys": [
+          "66e7f86fe80863df",
+          "e14f362db549ccb9",
+          "342759f0d5d67dfd",
+          "c05ffc07cde8612e"
+        ],
+        "variants": [
+          "TypeScript"
+        ]
+      },
+      {
+        "name": "Android",
+        "count": 2,
+        "share": 0.0645,
+        "keys": [
+          "e051ad2ab53c6e1c",
+          "d5ac6eb7cb29b6da"
+        ],
+        "variants": [
+          "Android"
+        ]
+      },
+      {
+        "name": "C++",
+        "count": 2,
+        "share": 0.0645,
+        "keys": [
+          "97011f0b55cc4d6e",
+          "e0e95b199af345ad"
+        ],
+        "variants": [
+          "C++"
+        ]
+      },
+      {
+        "name": "Google Cloud",
+        "count": 2,
+        "share": 0.0645,
+        "keys": [
+          "951db4289e6cac53",
+          "15651458d81c0824"
+        ],
+        "variants": [
+          "Google Cloud Platform"
+        ]
+      },
+      {
+        "name": "Lucene",
+        "count": 2,
+        "share": 0.0645,
+        "keys": [
+          "d25c673cae36592f",
+          "de67dbbd442a7a57"
+        ],
+        "variants": [
+          "Lucene"
+        ]
+      },
+      {
+        "name": "Ruby",
+        "count": 2,
+        "share": 0.0645,
+        "keys": [
+          "351371c015b25cc4",
+          "825e9fab23fa7b17"
+        ],
+        "variants": [
+          "Ruby"
+        ]
+      },
+      {
+        "name": ".NET",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "d3cbd96f6efd04b7"
+        ],
+        "variants": [
+          ".NET"
+        ]
+      },
+      {
+        "name": ".NET Core",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "d3cbd96f6efd04b7"
+        ],
+        "variants": [
+          ".NET Core"
+        ]
+      },
+      {
+        "name": "4G LTE",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "7354d5cb1d608e1c"
+        ],
+        "variants": [
+          "4G LTE"
+        ]
+      },
+      {
+        "name": "5G NR",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "7354d5cb1d608e1c"
+        ],
+        "variants": [
+          "5G NR"
+        ]
+      },
+      {
+        "name": "ASP.NET",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "d3cbd96f6efd04b7"
+        ],
+        "variants": [
+          "ASP.NET"
+        ]
+      },
+      {
+        "name": "Angular",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "66e7f86fe80863df"
+        ],
+        "variants": [
+          "Angular"
+        ]
+      },
+      {
+        "name": "C#",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "d3cbd96f6efd04b7"
+        ],
+        "variants": [
+          "C#"
+        ]
+      },
+      {
+        "name": "C,C++",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "e3b561e0089fc2f1"
+        ],
+        "variants": [
+          "C,C++"
+        ]
+      },
+      {
+        "name": "Dbt",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "11886eae0aafa6f2"
+        ],
+        "variants": [
+          "dbt"
+        ]
+      },
+      {
+        "name": "EHR",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "15b6b740126e02c3"
+        ],
+        "variants": [
+          "EHR"
+        ]
+      },
+      {
+        "name": "Elasticsearch",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "d25c673cae36592f"
+        ],
+        "variants": [
+          "Elasticsearch"
+        ]
+      },
+      {
+        "name": "FedRAMP",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "9a854d0a9ab461f8"
+        ],
+        "variants": [
+          "FedRAMP"
+        ]
+      },
+      {
+        "name": "Fivetran",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "11886eae0aafa6f2"
+        ],
+        "variants": [
+          "Fivetran"
+        ]
+      },
+      {
+        "name": "GitHub",
+        "count": 1,
+        "share": 0.0323,
+        "keys": [
+          "342759f0d5d67dfd"
+        ],
+        "variants": [
+          "GitHub"
+        ]
+      }
+    ],
+    "skill_postings": 31,
+    "titles": [
+      {
+        "name": "Software Engineer",
+        "count": 15,
+        "share": 0.124,
+        "keys": [
+          "64aeb360d9ecd646",
+          "d663b1d65e3f8cba",
+          "8348cdcc17b3c775",
+          "e14f362db549ccb9",
+          "65b09aad95836710",
+          "342759f0d5d67dfd",
+          "5b7599d1bf19bd33",
+          "1c24faab9e08f8cd",
+          "c05ffc07cde8612e",
+          "97f241b2c37ee14e",
+          "5272159c6b16c41a",
+          "88b91f8e0bd59a23",
+          "9768664ad3125718",
+          "4ac02bf52e7fe0fb",
+          "abae46076c7aeb13"
+        ]
+      },
+      {
+        "name": "Senior Software Engineer",
+        "count": 8,
+        "share": 0.0661,
+        "keys": [
+          "89e0ad67d23f3a45",
+          "3fcf7e4c9b44ed30",
+          "314708617a95cc63",
+          "2ea97154fbe2a385",
+          "01df95dfa43c5f85",
+          "8b3c3df4289e6583",
+          "91d66c9c41e1a0cb",
+          "eb3c5b61a543e312"
+        ]
+      },
+      {
+        "name": "Software Developer 2",
+        "count": 4,
+        "share": 0.0331,
+        "keys": [
+          "b0a082c499e85873",
+          "e389f9ee402bd135",
+          "1c2166d2df84dc94",
+          "8aad9dae3894e7a5"
+        ]
+      },
+      {
+        "name": "Staff Software Engineer",
+        "count": 4,
+        "share": 0.0331,
+        "keys": [
+          "61e69b903cd0b713",
+          "be9872f4c053f1a4",
+          "7e9947ab59466516",
+          "b4f41f066855bf71"
+        ]
+      },
+      {
+        "name": "Principal Software Engineer",
+        "count": 3,
+        "share": 0.0248,
+        "keys": [
+          "4cf3bf0072152cf1",
+          "a6438aeb29e27b37",
+          "97011f0b55cc4d6e"
+        ]
+      },
+      {
+        "name": "Senior Software Developer",
+        "count": 3,
+        "share": 0.0248,
+        "keys": [
+          "55ff9970f1a4130d",
+          "82f63a4d756cb8ee",
+          "f6c7537c0b954154"
+        ]
+      },
+      {
+        "name": "Software Developer",
+        "count": 3,
+        "share": 0.0248,
+        "keys": [
+          "c212d1bb63433aaf",
+          "0a16b4c163cfac90",
+          "893dece16cc6bf57"
+        ]
+      },
+      {
+        "name": "Software Developer 3",
+        "count": 3,
+        "share": 0.0248,
+        "keys": [
+          "05d046e79a57d255",
+          "2856850877d35802",
+          "29c0d2d671407e38"
+        ]
+      }
+    ],
+    "seniority": [
+      {
+        "name": "senior",
+        "count": 57,
+        "share": 0.4711,
+        "keys": [
+          "05d046e79a57d255",
+          "fd6ae336792e6baf",
+          "f9102a76923114ce",
+          "2856850877d35802",
+          "29c0d2d671407e38",
+          "89e0ad67d23f3a45",
+          "55ff9970f1a4130d",
+          "951db4289e6cac53",
+          "15651458d81c0824",
+          "82f63a4d756cb8ee",
+          "f6c7537c0b954154",
+          "66e7f86fe80863df",
+          "c7ede0b3f50f85bb",
+          "534f17952923810e",
+          "15b6b740126e02c3",
+          "3fcf7e4c9b44ed30",
+          "d4e044aff7c57b1d",
+          "d60d0bf3f7510ffe",
+          "7354d5cb1d608e1c",
+          "ffaef3cea669a1b9",
+          "9c50802f4f530b4a",
+          "344c8d35e70dbda6",
+          "0795875c90ee898b",
+          "de67dbbd442a7a57",
+          "593e18e66fcbfd9d",
+          "0c4c020562bcb001",
+          "c992419b134d250d",
+          "a65c5d335e4b6b99",
+          "6902a39de0d04eb8",
+          "fba43d487290de28",
+          "314708617a95cc63",
+          "3d20b0d2a730b8dc",
+          "2ea97154fbe2a385",
+          "595af1c0c67d9ebf",
+          "633bc04f16bdac72",
+          "01df95dfa43c5f85",
+          "11886eae0aafa6f2",
+          "e051ad2ab53c6e1c",
+          "61f663653f9cc36e",
+          "9a854d0a9ab461f8",
+          "351371c015b25cc4",
+          "7e9947ab59466516",
+          "11c90736d92423f9",
+          "b4f41f066855bf71",
+          "8b3c3df4289e6583",
+          "4718289c00ac0f63",
+          "cb31364f70390810",
+          "50d46c1857395c70",
+          "91d66c9c41e1a0cb",
+          "d3cbd96f6efd04b7",
+          "75e228a44d16432b",
+          "eb3c5b61a543e312",
+          "e91c865f53348905",
+          "8a07680ea2f282f7",
+          "4ac02bf52e7fe0fb",
+          "e3b561e0089fc2f1",
+          "c749ef1da61dd024"
+        ]
+      },
+      {
+        "name": "unspecified",
+        "count": 38,
+        "share": 0.314,
+        "keys": [
+          "0df4b2dc016c216e",
+          "609bd15508bedc1e",
+          "8348cdcc17b3c775",
+          "e14f362db549ccb9",
+          "65b09aad95836710",
+          "b88fa393a5ebd0a0",
+          "93c6c623b9bc367c",
+          "d83d166cc5c44366",
+          "01834c38e7ad4a10",
+          "e3cc1bb0453624c5",
+          "4eeeaae7b11619f8",
+          "c3253026ce2380d5",
+          "342759f0d5d67dfd",
+          "f8054417ea42d33f",
+          "c212d1bb63433aaf",
+          "5143feec62a22252",
+          "5b7599d1bf19bd33",
+          "cc93a0b4398516ff",
+          "e0e95b199af345ad",
+          "3c4ef17670e03808",
+          "0a16b4c163cfac90",
+          "1c24faab9e08f8cd",
+          "7c569ca1261cbc63",
+          "5a99c01e0010d44f",
+          "c05ffc07cde8612e",
+          "825e9fab23fa7b17",
+          "893dece16cc6bf57",
+          "e327b1c0e4169dd9",
+          "b4f327e4e577c79f",
+          "940782568c2de6af",
+          "a86e0eb24bb166cb",
+          "6b5d142f0222338b",
+          "d5ac6eb7cb29b6da",
+          "97f241b2c37ee14e",
+          "5272159c6b16c41a",
+          "88b91f8e0bd59a23",
+          "9768664ad3125718",
+          "abae46076c7aeb13"
+        ]
+      },
+      {
+        "name": "lead",
+        "count": 14,
+        "share": 0.1157,
+        "keys": [
+          "4cf3bf0072152cf1",
+          "de5cd8cb5ffcfe23",
+          "881151322344c535",
+          "a6438aeb29e27b37",
+          "61e69b903cd0b713",
+          "be9872f4c053f1a4",
+          "d0e1663ad0095cd4",
+          "ea6794c6d4a88f2c",
+          "97011f0b55cc4d6e",
+          "f64ddce796fd6c7d",
+          "d25c673cae36592f",
+          "31df7e088ea15a51",
+          "2ffed68aef71cbb4",
+          "30a49770c9cfa7f4"
+        ]
+      },
+      {
+        "name": "mid",
+        "count": 7,
+        "share": 0.0579,
+        "keys": [
+          "b0a082c499e85873",
+          "e389f9ee402bd135",
+          "1c2166d2df84dc94",
+          "8aad9dae3894e7a5",
+          "c77cc5aea149672f",
+          "d6f486f15ed6a2ad",
+          "3592141ff280524e"
+        ]
+      },
+      {
+        "name": "junior",
+        "count": 5,
+        "share": 0.0413,
+        "keys": [
+          "64aeb360d9ecd646",
+          "d663b1d65e3f8cba",
+          "55f0388edf059508",
+          "69c2796e1c852a4d",
+          "bcd4fcf6b58dd6f4"
+        ]
+      }
+    ],
+    "work_mode": [
+      {
+        "name": "unspecified",
+        "count": 103,
+        "share": 0.8512,
+        "keys": [
+          "05d046e79a57d255",
+          "fd6ae336792e6baf",
+          "b0a082c499e85873",
+          "f9102a76923114ce",
+          "2856850877d35802",
+          "29c0d2d671407e38",
+          "e389f9ee402bd135",
+          "89e0ad67d23f3a45",
+          "4cf3bf0072152cf1",
+          "64aeb360d9ecd646",
+          "55ff9970f1a4130d",
+          "82f63a4d756cb8ee",
+          "d663b1d65e3f8cba",
+          "de5cd8cb5ffcfe23",
+          "f6c7537c0b954154",
+          "1c2166d2df84dc94",
+          "881151322344c535",
+          "c7ede0b3f50f85bb",
+          "a6438aeb29e27b37",
+          "61e69b903cd0b713",
+          "be9872f4c053f1a4",
+          "534f17952923810e",
+          "d0e1663ad0095cd4",
+          "15b6b740126e02c3",
+          "3fcf7e4c9b44ed30",
+          "c77cc5aea149672f",
+          "ea6794c6d4a88f2c",
+          "d60d0bf3f7510ffe",
+          "97011f0b55cc4d6e",
+          "7354d5cb1d608e1c",
+          "ffaef3cea669a1b9",
+          "f64ddce796fd6c7d",
+          "d25c673cae36592f",
+          "9c50802f4f530b4a",
+          "344c8d35e70dbda6",
+          "0795875c90ee898b",
+          "de67dbbd442a7a57",
+          "593e18e66fcbfd9d",
+          "0c4c020562bcb001",
+          "c992419b134d250d",
+          "a65c5d335e4b6b99",
+          "6902a39de0d04eb8",
+          "fba43d487290de28",
+          "8348cdcc17b3c775",
+          "314708617a95cc63",
+          "d6f486f15ed6a2ad",
+          "b88fa393a5ebd0a0",
+          "d83d166cc5c44366",
+          "2ea97154fbe2a385",
+          "01834c38e7ad4a10",
+          "595af1c0c67d9ebf",
+          "e3cc1bb0453624c5",
+          "4eeeaae7b11619f8",
+          "633bc04f16bdac72",
+          "342759f0d5d67dfd",
+          "01df95dfa43c5f85",
+          "f8054417ea42d33f",
+          "5143feec62a22252",
+          "cc93a0b4398516ff",
+          "11886eae0aafa6f2",
+          "e0e95b199af345ad",
+          "e051ad2ab53c6e1c",
+          "2ffed68aef71cbb4",
+          "61f663653f9cc36e",
+          "9a854d0a9ab461f8",
+          "351371c015b25cc4",
+          "7e9947ab59466516",
+          "55f0388edf059508",
+          "3c4ef17670e03808",
+          "0a16b4c163cfac90",
+          "11c90736d92423f9",
+          "1c24faab9e08f8cd",
+          "b4f41f066855bf71",
+          "7c569ca1261cbc63",
+          "8b3c3df4289e6583",
+          "5a99c01e0010d44f",
+          "3592141ff280524e",
+          "c05ffc07cde8612e",
+          "4718289c00ac0f63",
+          "825e9fab23fa7b17",
+          "893dece16cc6bf57",
+          "e327b1c0e4169dd9",
+          "cb31364f70390810",
+          "b4f327e4e577c79f",
+          "50d46c1857395c70",
+          "91d66c9c41e1a0cb",
+          "940782568c2de6af",
+          "d3cbd96f6efd04b7",
+          "a86e0eb24bb166cb",
+          "75e228a44d16432b",
+          "d5ac6eb7cb29b6da",
+          "eb3c5b61a543e312",
+          "5272159c6b16c41a",
+          "88b91f8e0bd59a23",
+          "e91c865f53348905",
+          "8a07680ea2f282f7",
+          "9768664ad3125718",
+          "69c2796e1c852a4d",
+          "bcd4fcf6b58dd6f4",
+          "e3b561e0089fc2f1",
+          "c749ef1da61dd024",
+          "30a49770c9cfa7f4",
+          "abae46076c7aeb13"
+        ]
+      },
+      {
+        "name": "onsite",
+        "count": 9,
+        "share": 0.0744,
+        "keys": [
+          "66e7f86fe80863df",
+          "8aad9dae3894e7a5",
+          "609bd15508bedc1e",
+          "93c6c623b9bc367c",
+          "3d20b0d2a730b8dc",
+          "31df7e088ea15a51",
+          "c3253026ce2380d5",
+          "5b7599d1bf19bd33",
+          "6b5d142f0222338b"
+        ]
+      },
+      {
+        "name": "remote",
+        "count": 5,
+        "share": 0.0413,
+        "keys": [
+          "0df4b2dc016c216e",
+          "d4e044aff7c57b1d",
+          "e14f362db549ccb9",
+          "65b09aad95836710",
+          "c212d1bb63433aaf"
+        ]
+      },
+      {
+        "name": "hybrid",
+        "count": 4,
+        "share": 0.0331,
+        "keys": [
+          "951db4289e6cac53",
+          "15651458d81c0824",
+          "97f241b2c37ee14e",
+          "4ac02bf52e7fe0fb"
+        ]
+      }
+    ]
+  }
+}
