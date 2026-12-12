@@ -1,0 +1,12 @@
+# secrets
+.env
+# local runtime data (checkpoints, memory store, API cache) and run outputs
+.scout/
+runs/
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# local working notes and scratch scripts
+_internal/
