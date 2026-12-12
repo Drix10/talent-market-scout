@@ -20,7 +20,7 @@
 <td align="center" width="25%"><h3>Every figure</h3>computed in code<br><sub>and recomputed by <code>scout verify</code></sub></td>
 <td align="center" width="25%"><h3>34 of 34</h3>ask-or-proceed decisions<br><sub><a href="#evals">10 held out</a> from prompt tuning</sub></td>
 <td align="center" width="25%"><h3>44 of 44</h3>title relevance calls<br><sub><a href="#evals">labelled eval</a> on the live model</sub></td>
-<td align="center" width="25%"><h3>286</h3>offline tests<br><sub>no keys, no network</sub></td>
+<td align="center" width="25%"><h3>288</h3>offline tests<br><sub>no keys, no network</sub></td>
 </tr>
 </table>
 
@@ -37,6 +37,16 @@ ask for, and how hard the role will be to fill. Each insight carries a confidenc
 postings behind it.
 
 ## See it first
+
+<p align="center">
+  <a href="docs/demo/talent-market-scout-demo.mp4"><img src="docs/demo/talent-market-scout-demo.gif" alt="A vague request, Engineer in Texas: the agent pauses with two questions, shows a search plan that is edited, runs the search and extraction, and opens the brief with its evidence, numbers and run log" width="840" /></a>
+</p>
+
+<p align="center"><sub>
+  A vague request ("Engineer, Texas"): two questions, an edited search plan, then the brief with its evidence.<br />
+  <a href="docs/demo/talent-market-scout-demo.mp4"><strong>Watch the full demo with narration (2:47)</strong></a>.
+  Searches in the recording replay responses cached from the live Adzuna API, and the wait is sped up.
+</sub></p>
 
 Two runs are saved in [`samples/`](samples). Each folder holds `brief.md`, `brief.json`, `questions.json`
 (what was asked and answered) and `evidence.json` (the postings and extractions behind every number).
@@ -97,7 +107,7 @@ python -m scout resume <thread_id>                           # continue a paused
 streamlit run app.py
 
 # checks
-python -m pytest                      # 286 offline tests, no keys needed
+python -m pytest                      # 288 offline tests, no keys needed
 python -m evals.run_evals             # two prompt evals against the real model
 python -m scout verify runs/<thread_id>
 ```
@@ -151,7 +161,7 @@ small functions in [`scout/graph.py`](scout/graph.py); nodes never choose their 
 
 Every model answer is a Pydantic model returned through `with_structured_output` (one place:
 `structured()` in [`scout/llm.py`](scout/llm.py)). A malformed or rejected answer is sent back to the
-model with the reason, then tried on a fallback model, then replaced by a code fallback.
+model with the reason, then tried on each fallback model, then replaced by a code fallback.
 
 | Call | Schema | Extra check in code |
 |---|---|---|
@@ -316,7 +326,7 @@ app.py             Streamlit UI
 tests/             unit tests per module, plus end-to-end graph tests on a fake market and a scripted model
 evals/             labelled cases and the eval runner
 samples/           two saved runs with their evidence
-docs/              design notes
+docs/              design notes and the demo video
 ```
 
 ## Deploying the UI
@@ -354,7 +364,9 @@ last as long as the instance does.
 - **Free-tier model limits.** A typical run makes about 11 model calls, inside Gemini's free limit of 15
   a minute. A run that broadens twice or analyses 300 postings makes up to about 22, so it waits once,
   for up to a minute, and logs a line when it does. Pacing is per process: two runs started together can
-  still be refused, and then the slower fallback model answers.
+  still be refused, and then the slower fallback model answers. The free tier also caps requests per model
+  per day; a model that has used its allowance is skipped, and `SCOUT_FALLBACK_MODEL` can list several
+  fallbacks for that case. When every listed model is exhausted the run stops with the provider's error.
 - **Only Gemini has been run end to end.** Other providers go through the same `init_chat_model` call but
   are untested.
 - **The UI has no login**, and SQLite persistence suits one process.
