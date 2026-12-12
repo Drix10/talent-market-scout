@@ -1,0 +1,34 @@
+{"role": "Data Analyst", "location": "Bangalore", "details": "", "expect": "clear"}
+{"role": "Registered Nurse", "location": "Houston", "details": "", "expect": "clear"}
+{"role": "Software Engineer", "location": "London", "details": "", "expect": "clear"}
+{"role": "Warehouse Associate", "location": "Dallas, TX", "details": "", "expect": "clear"}
+{"role": "Civil Engineer", "location": "Austin", "details": "", "expect": "clear"}
+{"role": "Product Manager", "location": "Berlin", "details": "senior, hybrid", "expect": "clear"}
+{"role": "Truck Driver", "location": "Chicago", "details": "", "expect": "clear"}
+{"role": "Accountant", "location": "Singapore", "details": "", "expect": "clear", "note": "a city-state is one market"}
+{"role": "Frontend Developer", "location": "Remote", "details": "remote anywhere in the United States, pay in USD", "expect": "clear", "note": "explicitly remote and nationwide"}
+{"role": "Electrician", "location": "Sydney", "details": "", "expect": "clear"}
+{"role": "DevOps Engineer", "location": "Toronto", "details": "", "expect": "clear"}
+{"role": "Customer Service Representative", "location": "Leeds", "details": "", "expect": "clear"}
+{"role": "Engineer", "location": "Texas", "details": "", "expect": "ask", "note": "role is a family and the location is a whole state"}
+{"role": "Manager", "location": "New York", "details": "", "expect": "ask", "note": "manager of what"}
+{"role": "Developer", "location": "India", "details": "", "expect": "ask", "note": "both too broad"}
+{"role": "Analyst", "location": "London", "details": "", "expect": "ask", "note": "data, financial, business"}
+{"role": "Data Scientist", "location": "USA", "details": "", "expect": "ask", "note": "a whole large country with no remote intent"}
+{"role": "Sales", "location": "Mumbai", "details": "", "expect": "ask", "note": "a function, not an occupation"}
+{"role": "Software Engineer", "location": "Springfield", "details": "", "expect": "ask", "note": "many places share the name"}
+{"role": "Driver", "location": "UK", "details": "", "expect": "ask", "note": "truck, delivery, bus; and a whole country"}
+{"role": "Designer", "location": "Paris", "details": "", "expect": "ask", "note": "graphic, UX, fashion"}
+{"role": "Technician", "location": "Germany", "details": "", "expect": "ask"}
+{"role": "Consultant", "location": "California", "details": "", "expect": "ask"}
+{"role": "Data Analyst", "location": "Dubai", "details": "", "expect": "ask", "note": "clear request, but no data for the UAE: code must ask for a supported market"}
+{"role": "HR Manager", "location": "Pune", "details": "", "expect": "clear", "held_out": true}
+{"role": "Barista", "location": "Seattle", "details": "", "expect": "clear", "held_out": true}
+{"role": "Electrical Engineer", "location": "Munich", "details": "", "expect": "clear", "held_out": true}
+{"role": "Graphic Designer", "location": "Melbourne", "details": "", "expect": "clear", "held_out": true}
+{"role": "Security Guard", "location": "Johannesburg", "details": "", "expect": "clear", "held_out": true}
+{"role": "Coordinator", "location": "Chicago", "details": "", "expect": "ask", "held_out": true}
+{"role": "Associate", "location": "London", "details": "", "expect": "ask", "held_out": true}
+{"role": "Supervisor", "location": "Ohio", "details": "", "expect": "ask", "held_out": true}
+{"role": "Software Engineer", "location": "Midwest", "details": "", "expect": "ask", "held_out": true}
+{"role": "Nurse", "location": "Florida", "details": "", "expect": "ask", "held_out": true}
